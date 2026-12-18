@@ -1009,33 +1009,33 @@
  },
  "clima": {
   "term": "clima",
-  "traffic": "5000+",
+  "traffic": "20000+",
   "news": [
    {
-    "title": "“Cuidado”: José Serra dijo a qué hora del jueves llega lo peor de las tormentas y en dónde",
-    "url": "https://www.montevideo.com.uy/Noticias/-Cuidado--Jose-Serra-dijo-a-que-hora-del-jueves-llega-lo-peor-de-las-tormentas-y-en-donde-uc985864",
-    "source": "Montevideo Portal"
+    "title": "Viernes caluroso y con probabilidad de tormentas severas en Paraguay",
+    "url": "https://www.ultimahora.com/viernes-caluroso-y-con-probabilidad-de-tormentas-severas-en-paraguay",
+    "source": "Última Hora"
    },
    {
-    "title": "Llegan las tormentas a Uruguay: del calor agobiante a las lluvias, el brusco cambio en el pronóstico",
-    "url": "https://www.elpais.com.uy/informacion/servicios/llegan-las-tormentas-a-uruguay-del-calor-agobiante-a-las-lluvias-el-brusco-cambio-en-el-pronostico",
-    "source": "EL PAÍS Uruguay"
+    "title": "Clima en Paraguay: Fin de semana traería lluvias y tormentas intensas",
+    "url": "https://www.abc.com.py/clima/2026/12/18/clima-en-paraguay-fin-de-semana-traeria-lluvias-y-tormentas-intensas/",
+    "source": "ABC Color"
    },
    {
-    "title": "Clima en Uruguay hoy: lo que hay que saber, según Inumet, para este jueves 17 de diciembre",
-    "url": "https://www.elobservador.com.uy/nacional/clima-uruguay-hoy-lo-que-hay-que-saber-segun-inumet-este-jueves-17-diciembre-n6067498",
-    "source": "El Observador"
+    "title": "Alerta meteorológica: anuncian severas tormentas para este fin de semana",
+    "url": "https://www.telefuturo.com.py/alerta-meteorologica-anuncian-severas-tormentas-para-este-fin-de-semana",
+    "source": "Telefuturo"
    }
   ],
   "first": "2026-09-30T10:20:33.150218+00:00",
-  "seen": "2026-12-17T15:39:49.120694+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "CL": "2026-12-12T11:22:02.077273+00:00",
+   "CL": "2026-12-18T10:44:50.209390+00:00",
    "BO": "2026-12-04T13:39:06.162548+00:00",
    "UY": "2026-12-17T15:39:49.120694+00:00",
    "CA": "2026-12-04T13:39:06.162548+00:00",
    "AR": "2026-12-08T10:46:15.565100+00:00",
-   "PY": "2026-12-11T21:15:09.764370+00:00",
+   "PY": "2026-12-18T10:44:50.209390+00:00",
    "VE": "2026-10-11T13:17:50.245833+00:00",
    "EC": "2026-12-04T13:39:06.162548+00:00"
   }
@@ -1076,7 +1076,7 @@
  },
  "tiempo": {
   "term": "tiempo",
-  "traffic": "2000+",
+  "traffic": "1000+",
   "news": [
    {
     "title": "\"Viene con bastante actividad\": Sistema frontal traerá lluvias y viento para la zona central en los próximos días",
@@ -1095,7 +1095,7 @@
    }
   ],
   "first": "2026-09-30T10:20:33.150218+00:00",
-  "seen": "2026-12-11T21:15:09.764370+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "CL": "2026-12-10T10:40:53.205305+00:00",
    "BO": "2026-12-04T13:39:06.162548+00:00",
@@ -1103,7 +1103,7 @@
    "UY": "2026-12-08T10:46:15.565100+00:00",
    "VE": "2026-10-11T13:17:50.245833+00:00",
    "EC": "2026-10-28T13:22:23.055464+00:00",
-   "BR": "2026-11-24T10:16:02.780918+00:00"
+   "BR": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "providencia": {
@@ -1134,26 +1134,26 @@
  },
  "lluvia": {
   "term": "lluvia",
-  "traffic": "2000+",
+  "traffic": "200000+",
   "news": [
    {
-    "title": "Meteorólogo advierte por lluvia y tormentas por 10 días en 3 departamentos: cuándo y dónde",
-    "url": "https://www.montevideo.com.uy/Noticias/Meteorologo-advierte-por-lluvia-y-tormentas-por-10-dias-en-3-departamentos-cuando-y-donde-uc985971",
-    "source": "Montevideo Portal"
+    "title": "¡Otro más! Ingresa nuevo frente frío este jueves; estados con lluvias y bajas temperaturas",
+    "url": "https://www.unotv.com/clima/lluvia-frente-frio-mexico/",
+    "source": "UnoTV"
    },
    {
-    "title": "Después de un trimestre \"muy lejos de los pronósticos\", se espera que fenómeno de El Niño afecte",
-    "url": "https://www.teledoce.com/telemundo/nacionales/despues-de-un-trimestre-muy-lejos-de-los-pronosticos-se-espera-que-fenomeno-de-el-nino-afecte-sobre-todo-a-tres-departamentos-del-norte/",
-    "source": "Teledoce.com"
+    "title": "CNPC LLAMA A TOMAR PRECAUCIONES POR LLUVIAS MUY FUERTES, VIENTO INTENSO Y FRÍO ESTA NOCHE Y MAÑANA VIERNES",
+    "url": "https://www.gob.mx/sspc/prensa/cnpc-llama-a-tomar-precauciones-por-lluvias-muy-fuertes-viento-intenso-y-frio-esta-noche-y-manana-viernes",
+    "source": "Gob MX"
    },
    {
-    "title": "Meteorólogo advirtió por una \"incipiente sequía\" en varias zonas de Uruguay y pronosticó cuándo podría llover",
-    "url": "https://www.elobservador.com.uy/nacional/meteorologo-advirtio-una-incipiente-sequia-varias-zonas-uruguay-y-pronostico-cuando-podria-llover-n6067409",
-    "source": "El Observador"
+    "title": "Frente frío número 13 avanza por México: Tijuana continuará con mañanas y noches frías",
+    "url": "https://es-us.noticias.yahoo.com/frente-fr%C3%ADo-n%C3%BAmero-13-avanza-150403861.html",
+    "source": "Yahoo"
    }
   ],
   "first": "2026-09-30T10:20:33.150218+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "CL": "2026-12-04T01:48:54.315107+00:00",
    "VE": "2026-11-11T22:57:43.557742+00:00",
@@ -1163,7 +1163,8 @@
    "US": "2026-10-15T12:46:52.766319+00:00",
    "BO": "2026-12-08T10:46:15.565100+00:00",
    "UY": "2026-12-18T04:28:11.391299+00:00",
-   "EC": "2026-12-10T10:40:53.205305+00:00"
+   "EC": "2026-12-10T10:40:53.205305+00:00",
+   "MX": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "evan-gershkovich": {
@@ -1661,7 +1662,7 @@
  },
  "meteorologia": {
   "term": "meteorología",
-  "traffic": "100+",
+  "traffic": "200+",
   "news": [
    {
     "title": "Alerta por fuerte oleaje en Venezuela por 48 h",
@@ -1680,15 +1681,15 @@
    }
   ],
   "first": "2026-09-30T20:57:40.415107+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "AR": "2026-11-28T09:54:47.099591+00:00",
    "CO": "2026-10-07T20:28:07.001690+00:00",
    "CL": "2026-11-24T10:16:02.780918+00:00",
-   "UY": "2026-11-15T20:31:05.651571+00:00",
+   "UY": "2026-12-18T10:44:50.209390+00:00",
    "PY": "2026-12-09T06:59:14.525466+00:00",
    "MX": "2026-11-25T03:58:55.241698+00:00",
-   "VE": "2026-12-18T04:28:11.391299+00:00"
+   "VE": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "decreto": {
@@ -4090,29 +4091,29 @@
   "traffic": "1000+",
   "news": [
    {
-    "title": "Rige una alerta amarilla por fuertes tormentas en el AMBA y otras ocho provincias",
-    "url": "https://www.infobae.com/sociedad/2026/12/17/rige-una-alerta-amarilla-por-fuertes-tormentas-en-el-amba-y-otras-ocho-provincias/",
-    "source": "Infobae"
+    "title": "Dos camiones se despistaron en las autopistas Rosario-Buenos Aires y Rosario-Santa Fe",
+    "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/dos-camiones-se-despistaron-en-las-autopistas-rosario-buenos-aires-y-rosario-santa-fe_622916",
+    "source": "Cadena 3 Argentina"
    },
    {
-    "title": "Se rompe el termómetro en Buenos Aires: cuándo llegará el pico de calor a los 34 grados",
-    "url": "https://www.c5n.com/sociedad/se-rompe-el-termometro-buenos-aires-cuando-llegara-el-pico-calor-los-34-grados-n257309",
-    "source": "C5N"
+    "title": "Clima en Gualeguaychú hoy: cuál es el pronóstico del tiempo para el 18 de diciembre de 2026",
+    "url": "https://www.lanacion.com.ar/clima/entre-rios/gualeguaychu/clima-en-gualeguaychu-hoy-cual-es-el-pronostico-del-tiempo-para-el-18-de-diciembre-de-2026-nid17122026/",
+    "source": "La Nación"
    },
    {
-    "title": "Cielo despejado en Buenos Aires y calor intenso en varias provincias",
-    "url": "https://www.radionacional.com.ar/cielo-despejado-en-buenos-aires-y-calor-intenso-en-varias-provincias/",
-    "source": "Radio Nacional Rock"
+    "title": "Así avanza la tormenta por Santa Fe",
+    "url": "https://www.ellitoral.com/area-metropolitana/santafe-tormentasfuertes-serviciometeorologiconacional-alertanaranja-smn-lluvias_0_V1TGONVqeB.html",
+    "source": "El Litoral"
    }
   ],
   "first": "2026-10-01T03:18:25.715586+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "PY": "2026-12-17T20:22:56.130705+00:00",
    "CL": "2026-12-17T02:05:54.860690+00:00",
    "AR": "2026-10-28T00:18:08.837710+00:00",
    "CO": "2026-10-07T14:39:37.828976+00:00",
-   "PE": "2026-12-18T04:28:11.391299+00:00",
+   "PE": "2026-12-18T10:44:50.209390+00:00",
    "EC": "2026-12-17T15:39:49.120694+00:00",
    "VE": "2026-11-17T10:30:12.644719+00:00",
    "US": "2026-10-07T14:39:37.828976+00:00",
@@ -5683,30 +5684,31 @@
  },
  "florence-pugh": {
   "term": "florence pugh",
-  "traffic": "200+",
+  "traffic": "100+",
   "news": [
    {
-    "title": "Don’t Expect Florence Pugh to Partake in ‘Pughsday’",
-    "url": "https://www.vulture.com/article/florence-pugh-dune-doomsday-pughsday.html",
-    "source": "Vulture"
+    "title": "5 Years Later, Florence Pugh’s 133-Minute Spy Thriller Is Still an Action Masterclass",
+    "url": "https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/",
+    "source": "Collider"
    },
    {
-    "title": "Florence Pugh’s Yelena Emerges as a Standout in ‘Avengers: Doomsday’",
-    "url": "https://www.imdb.com/news/ni66155917/",
-    "source": "IMDb"
+    "title": "Black Widow Showcases Florence Pugh in Marvel Spy Action",
+    "url": "https://cwibc.co.id/en/black-widow-florence-pugh-marvel",
+    "source": "cwibc.co.id"
    },
    {
-    "title": "\"Avengers: Doomsday\" star Florence Pugh on joining the Marvel universe",
-    "url": "https://abc7ny.com/videoClip/20164310/",
-    "source": "ABC7 New York"
+    "title": "Marvel's Black Widow: A Post-Avengers: Endgame Prequel?",
+    "url": "https://www.yahoo.com/entertainment/videos/marvels-black-widow-post-avengers-180000204.html",
+    "source": "Yahoo"
    }
   ],
   "first": "2026-10-01T06:27:25.409626+00:00",
-  "seen": "2026-12-17T08:45:05.038452+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "US": "2026-10-01T06:27:25.409626+00:00",
    "CL": "2026-11-09T23:30:20.398536+00:00",
-   "MX": "2026-12-17T08:45:05.038452+00:00"
+   "MX": "2026-12-17T08:45:05.038452+00:00",
+   "CA": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "jim-carrey": {
@@ -10626,7 +10628,7 @@
    }
   ],
   "first": "2026-10-01T23:01:06.416205+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "BO": "2026-12-17T20:22:56.130705+00:00",
    "MX": "2026-11-13T01:22:02.883849+00:00",
@@ -10636,7 +10638,7 @@
    "UY": "2026-11-25T14:08:25.248184+00:00",
    "CO": "2026-10-29T16:42:26.637190+00:00",
    "US": "2026-10-31T10:45:55.237443+00:00",
-   "PY": "2026-12-18T04:28:11.391299+00:00",
+   "PY": "2026-12-18T10:44:50.209390+00:00",
    "VE": "2026-11-18T02:12:20.347919+00:00"
   }
  },
@@ -11933,28 +11935,28 @@
   "traffic": "1000+",
   "news": [
    {
-    "title": "Anthropic ayudará a pagar intereses de un bono de centro de datos de 5.250 millones de dólares a medida que el rendimiento se acerca al 11%",
-    "url": "https://investinglive.com/es/acciones/anthropic-ayudara-a-pagar-intereses-de-un-bono-de-centro-de-datos-de-5250-millones-de-dolares-a-medida-que-el-rendimiento-se-acerca-al/",
-    "source": "investingLive"
+    "title": "Jubilados. La Provincia oficializó el bono de $ 100 mil: quiénes lo cobrarán",
+    "url": "https://www.lavoz.com.ar/politica/provincia-oficializo-bono-100-mil-cobraran_0_T7Sexsnv85.html",
+    "source": "La Voz del Interior"
    },
    {
-    "title": "¿No pueden más los propietarios de centros de computación? Los centros de datos de IA se acercan al límite de resistencia de Wall Street",
-    "url": "https://www.weex.com/es-ES/news/detail/can-compute-landlords-no-longer-take-the-strain-ai-data-centers-are-pushing-wall-streets-limits-vh3d2srzg488f45v0ci6eaah",
-    "source": "WEEX"
+    "title": "Se adelanta el medio aguinaldo: este miércoles cobrarán jubilados, pensionados y empleados provinciales",
+    "url": "https://prensa.cba.gov.ar/se-adelanta-el-medio-aguinaldo-este-miercoles-cobraran-jubilados-pensionados-y-empleados-provinciales/",
+    "source": "Prensa Cba"
    },
    {
-    "title": "TeraWulf fija el precio de $5.25 mil millones en bonos al 10.25% para financiar un campus de datos en Kentucky",
-    "url": "https://es.tradingview.com/news/tradingview:6303657d3a2d1:0/",
-    "source": "TradingView"
+    "title": "En Córdoba, el mínimo de un jubilado será de $1 millón y habrá bono navideño",
+    "url": "https://www.eldia.com/politica-y-economia/en-cordoba-el-minimo-de-un-jubilado-sera-de-1-millon-y-habra-bono-navideno-politica-y-economia_1797447570",
+    "source": "Diario El Día de La Plata"
    }
   ],
   "first": "2026-10-02T02:28:44.182668+00:00",
-  "seen": "2026-12-17T20:22:56.130705+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "CL": "2026-12-04T21:51:12.184604+00:00",
    "VE": "2026-12-04T01:48:54.315107+00:00",
    "PE": "2026-11-26T15:36:53.624398+00:00",
-   "AR": "2026-10-19T17:05:30.723530+00:00",
+   "AR": "2026-12-18T10:44:50.209390+00:00",
    "CO": "2026-10-22T19:48:52.879618+00:00",
    "EC": "2026-11-20T17:40:13.542459+00:00",
    "CA": "2026-11-13T08:34:08.202508+00:00",
@@ -12858,7 +12860,7 @@
  },
  "tiempo-de-manana": {
   "term": "tiempo de mañana",
-  "traffic": "200000+",
+  "traffic": "100000+",
   "news": [
    {
     "title": "Nubes y claros en Guadalajara: el pronóstico del tiempo para este viernes 18 de diciembre de 2026",
@@ -12877,13 +12879,14 @@
    }
   ],
   "first": "2026-10-02T04:54:09.351629+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "CL": "2026-10-20T00:56:41.944905+00:00",
    "AR": "2026-11-16T00:49:58.882469+00:00",
    "PE": "2026-11-30T03:59:38.202666+00:00",
-   "UY": "2026-12-17T08:45:05.038452+00:00",
-   "MX": "2026-12-18T04:28:11.391299+00:00"
+   "UY": "2026-12-18T10:44:50.209390+00:00",
+   "MX": "2026-12-18T04:28:11.391299+00:00",
+   "PY": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "pop-up-bts": {
@@ -14040,29 +14043,29 @@
  },
  "temblor-hoy": {
   "term": "temblor hoy",
-  "traffic": "1000+",
+  "traffic": "200+",
   "news": [
    {
-    "title": "Terremoto en México: Un sismo de magnitud 6,8 sacude el sur del país y se siente en la capital",
-    "url": "https://www.bbc.com/mundo/articles/cqevr1nykxg7o",
-    "source": "BBC"
+    "title": "IGP reporta temblor en Perú hoy, jueves 17: epicentro, magnitud y último reporte sísmico",
+    "url": "https://elcomercio.pe/peru/igp-reporta-temblor-en-peru-hoy-epicentro-magnitud-y-ultimo-reporte-sismico-tdpe-noticia/",
+    "source": "El Comercio Perú"
    },
    {
-    "title": "Así sacudió el sismo de 6,8 a una iglesia en Chiapas, México",
-    "url": "https://cnnespanol.cnn.com/2026/11/30/mexico/video/sismo-chiapas-mexico-iglesia-orix",
-    "source": "CNN en Español"
+    "title": "Un sismo de magnitud 4.5 remeció la región Loreto esta mañana",
+    "url": "https://rpp.pe/peru/loreto/loreto-sismo-de-magnitud-45-remecio-la-region-esta-manana-noticia-1723040",
+    "source": "RPP Noticias"
    },
    {
-    "title": "Sismo de magnitud preliminar 6,8 sacude el sur de México",
-    "url": "https://elsoldemargarita.com.ve/posts/post/id:259366/Sismo-de-magnitud-preliminar-6,8-sacude-el-sur-de-M%C3%A9xico",
-    "source": ".: El Sol de Margarita :."
+    "title": "Arequipa acumula 127 sismos en 2026: temblor de magnitud 3.9 se registró en Atico",
+    "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-acumula-127-sismos-en-2026-temblor-de-magnitud-39-se-registro-en-atico-noticia/",
+    "source": "Diario Correo"
    }
   ],
   "first": "2026-10-02T08:54:27.243946+00:00",
-  "seen": "2026-12-01T05:59:33.177129+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "MX": "2026-11-19T09:14:02.790339+00:00",
-   "PE": "2026-11-22T22:22:48.919627+00:00",
+   "PE": "2026-12-18T10:44:50.209390+00:00",
    "EC": "2026-11-19T09:14:02.790339+00:00",
    "CL": "2026-11-11T08:07:09.523808+00:00",
    "VE": "2026-12-01T05:59:33.177129+00:00",
@@ -14797,28 +14800,28 @@
   "traffic": "200+",
   "news": [
    {
-    "title": "First Alert 6am Forecast 12/17",
-    "url": "https://www.1011now.com/video/2026/12/17/first-alert-6am-forecast-1217/",
-    "source": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE"
+    "title": "Mid-South Weather: Quiet weekend ahead; rain, storms impact travel mid-next week",
+    "url": "https://www.actionnews5.com/2026/12/18/mid-south-weather-quiet-weekend-ahead-rain-storms-impact-travel-mid-next-week/",
+    "source": "Action News 5"
    },
    {
-    "title": "Weather Forecast for Thursday, December 17, 2026",
-    "url": "https://www.sweetwaternow.com/weather-forecast-for-thursday-december-17-2026/",
-    "source": "SweetwaterNOW"
+    "title": "Cold front bring cooler temperatures to the Mid-South",
+    "url": "https://www.yahoo.com/news/videos/cold-front-bring-cooler-temperatures-045436471.html",
+    "source": "Yahoo"
    },
    {
-    "title": "Liz Braden's Thursday morning forecast",
-    "url": "https://www.newsbreak.com/21-alive-news-1982312/5075540747811-liz-braden-s-thursday-morning-forecast",
-    "source": "NewsBreak: Local News & Alerts"
+    "title": "Tippah County roundup, Dec. 13, 2026: Hard freeze ahead; North Tippah unveils Titans",
+    "url": "https://tippahnews.com/tippah-county-news/tippah-county-roundup-dec-13-2026-hard-freeze-ahead-north-tippah-unveils-titans/",
+    "source": "Tippah News"
    }
   ],
   "first": "2026-10-02T15:29:54.938233+00:00",
-  "seen": "2026-12-17T15:39:49.120694+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "CL": "2026-12-10T10:40:53.205305+00:00",
+   "CL": "2026-12-18T10:44:50.209390+00:00",
    "UY": "2026-12-17T15:39:49.120694+00:00",
    "EC": "2026-12-16T13:24:17.628225+00:00",
-   "PY": "2026-11-11T22:57:43.557742+00:00",
+   "PY": "2026-12-18T10:44:50.209390+00:00",
    "VE": "2026-11-07T13:26:30.709852+00:00",
    "AR": "2026-12-08T10:46:15.565100+00:00",
    "PE": "2026-12-17T15:39:49.120694+00:00",
@@ -14834,25 +14837,25 @@
   "traffic": "100+",
   "news": [
    {
-    "title": "Prévisions météo du mercredi 16 décembre 2026 à Lyon",
-    "url": "https://www.20minutes.fr/planete/previsions-meteo/4270336-20261216-meteo-lyon-previsions-mercredi-16-decembre-2026",
-    "source": "20 Minutes"
+    "title": "Un courant-jet à 300 km/h : vers une tempête en France ce week-end ?",
+    "url": "https://actualite.lachainemeteo.com/actualite-meteo/2026-12-14/un-courant-jet-a-300-km-h-vers-un-risque-de-tempete-en-france-ce-week-end-95166",
+    "source": "La Chaîne Météo"
    },
    {
-    "title": "La météo change drastiquement à Lyon, les températures en forte hausse : à quoi s'attendre",
-    "url": "https://actu.fr/auvergne-rhone-alpes/lyon_69123/la-meteo-change-drastiquement-a-lyon-les-temperatures-en-forte-hausse-a-quoi-s-attendre_65186393.html",
-    "source": "Actu.fr"
+    "title": "Météo : pluies et vent en fin de semaine",
+    "url": "https://meteofrance.com/actualites/meteo-temps-plus-perturbe-en-fin-de-semaine",
+    "source": "METEO France"
    },
    {
-    "title": "Soleil et douceur impressionnante ce mercredi, jusqu'à 14 degrés attendus",
-    "url": "https://www.lyoncapitale.fr/actualite/soleil-et-douceur-impressionnante-ce-mercredi-jusqu-a-14-degres-attendus",
-    "source": "Lyon Capitale"
+    "title": "Tempête Diane : une immense dépression de plus de 2 000 km va englober la France ce week-end 18/12/2026",
+    "url": "https://www.meteo-paris.com/actualites/tempete-diane-une-immense-depression-de-plus-de-2-000-km-va-englober-la-france-ce-week-end",
+    "source": "Meteo-Paris.com"
    }
   ],
   "first": "2026-10-02T15:29:54.938233+00:00",
-  "seen": "2026-12-16T13:24:17.628225+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "CL": "2026-12-12T11:22:02.077273+00:00",
+   "CL": "2026-12-18T10:44:50.209390+00:00",
    "CA": "2026-12-05T12:27:57.075597+00:00",
    "MX": "2026-12-16T13:24:17.628225+00:00",
    "BR": "2026-11-24T10:16:02.780918+00:00"
@@ -17183,11 +17186,11 @@
    }
   ],
   "first": "2026-10-02T23:57:24.176414+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "AR": "2026-10-22T00:07:48.719490+00:00",
-   "PY": "2026-12-18T04:28:11.391299+00:00",
-   "UY": "2026-12-18T04:28:11.391299+00:00",
+   "PY": "2026-12-18T10:44:50.209390+00:00",
+   "UY": "2026-12-18T10:44:50.209390+00:00",
    "CL": "2026-10-12T01:34:52.943748+00:00",
    "CA": "2026-10-26T01:30:32.170656+00:00",
    "BO": "2026-11-07T06:25:35.311887+00:00",
@@ -19118,7 +19121,7 @@
  },
  "salario-minimo": {
   "term": "salario mínimo",
-  "traffic": "100+",
+  "traffic": "200+",
   "news": [
    {
     "title": "Gobierno definió aumento de 7% para el salario mínimo nacional en 2027",
@@ -19137,14 +19140,14 @@
    }
   ],
   "first": "2026-10-03T05:06:03.761147+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "BR": "2026-11-18T19:16:01.238361+00:00",
    "VE": "2026-12-07T10:20:35.670121+00:00",
    "CO": "2026-11-02T23:59:27.655460+00:00",
    "PE": "2026-10-23T12:46:03.349235+00:00",
    "MX": "2026-11-20T17:40:13.542459+00:00",
-   "UY": "2026-12-18T04:28:11.391299+00:00"
+   "UY": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "tabilo": {
@@ -27313,25 +27316,25 @@
   "traffic": "100+",
   "news": [
    {
-    "title": "Resultados de La Caribeña Día hoy, martes 15 de diciembre: número ganador del último sorteo",
-    "url": "https://www.noticiascaracol.com/economia/resultados-de-la-caribena-dia-hoy-martes-15-de-diciembre-numero-ganador-del-ultimo-sorteo-so35",
+    "title": "Caribeña Noche hoy, 17 de diciembre: resultado del sorteo y número ganador",
+    "url": "https://www.noticiascaracol.com/economia/caribena-noche-hoy-17-de-diciembre-resultado-del-sorteo-y-numero-ganador-so35",
     "source": "Noticias Caracol"
    },
    {
-    "title": "Lotería La Caribeña Día resultados hoy del sorteo",
-    "url": "https://www.semana.com/loterias/articulo/loteria-la-caribena-dia-resultados-hoy-del-sorteo/202627/",
+    "title": "Lotería La Caribeña Noche resultados hoy del sorteo",
+    "url": "https://www.semana.com/loterias/articulo/loteria-la-caribena-noche-resultados-hoy-del-sorteo/202655/",
     "source": "Revista Semana"
    },
    {
-    "title": "Caribeña Día, resultado del último sorteo de este domingo 13 de diciembre de 2026: número ganador",
-    "url": "https://www.bluradio.com/economia/juegos-de-azar/caribena-dia-resultado-del-ultimo-sorteo-de-este-domingo-13-de-diciembre-de-2026-numero-ganador-so35",
-    "source": "Blu Radio"
+    "title": "¿Sábado millonario? Consulte los resultados de Chontico, El Sinuano y La Caribeña Día para HOY 12 de diciembre de 2026",
+    "url": "https://www.alerta.com.co/bolsillo/resultados-chontico-el-sinuano-y-la-caribena-dia-sabado-12-diciembre-2026-256417",
+    "source": "Alerta"
    }
   ],
   "first": "2026-10-04T07:54:29.398968+00:00",
-  "seen": "2026-12-16T13:24:17.628225+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "CO": "2026-12-16T13:24:17.628225+00:00"
+   "CO": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "loteria-de-boyaca": {
@@ -27896,28 +27899,28 @@
  },
  "la-nacion": {
   "term": "la nación",
-  "traffic": "500+",
+  "traffic": "100+",
   "news": [
    {
-    "title": "¿Mensaje para Prieto?: Ever Villalba receta “dosis de humildad” para no matar unidad opositora",
-    "url": "https://www.abc.com.py/politica/2026/11/01/mensaje-para-prieto-ever-villalba-receta-dosis-de-humildad-para-no-matar-unidad-opositora/",
-    "source": "ABC Color"
+    "title": "Las acciones de La Nación, en litigio",
+    "url": "https://www.pagina12.com.ar/2026/12/16/las-acciones-de-la-nacion-en-litigio/",
+    "source": "Página|12"
    },
    {
-    "title": "“Un liberal puede ser presidente”: Estigarribia reivindica el legado de Eligio Ayala",
-    "url": "https://www.lanacion.com.py/politica/2026/11/01/un-liberal-puede-ser-presidente-estigarribia-reivindica-el-legado-de-eligio-ayala/",
+    "title": "La Nación: la Cámara Comercial ordenó \"anotar el litigio\" por las acciones que reclama Esmeralda Mitre y emplazó al diario",
+    "url": "https://www.perfil.com/protagonistas/la-nacion-la-camara-comercial-ordeno-anotar-el-litigio-por-las-acciones-que-reclama-esmeralda-mitre-y-emplazo-al-diario-aUy4x7a3zkcE",
+    "source": "Perfil"
+   },
+   {
+    "title": "Novedad en el transporte: ya se puede pagar con tarjeta, celular y QR en las siete líneas de trenes del AMBA",
+    "url": "https://www.lanacion.com.ar/sociedad/novedad-en-el-transporte-ya-se-puede-pagar-con-tarjeta-celular-y-qr-en-las-siete-lineas-de-trenes-nid17122026/",
     "source": "La Nación"
-   },
-   {
-    "title": "Ricardo Estigarribia reivindica que PLRA lidere la chapa",
-    "url": "https://www.ultimahora.com/ricardo-estigarribia-reivindica-que-plra-lidere-la-chapa",
-    "source": "Última Hora"
    }
   ],
   "first": "2026-10-04T13:47:43.740708+00:00",
-  "seen": "2026-11-05T10:29:24.871034+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "AR": "2026-11-05T10:29:24.871034+00:00",
+   "AR": "2026-12-18T10:44:50.209390+00:00",
    "VE": "2026-10-25T00:04:04.057916+00:00",
    "UY": "2026-10-17T14:05:56.513197+00:00",
    "PY": "2026-11-02T07:25:35.345352+00:00"
@@ -30321,28 +30324,28 @@
  },
  "explosivo": {
   "term": "explosivo",
-  "traffic": "200+",
+  "traffic": "1000+",
   "news": [
    {
-    "title": "Ceera pide mesa urgente de seguridad tras nuevos ataques contra centrales hidroeléctricas",
-    "url": "https://www.larepublica.co/economia/ceera-pide-mesa-urgente-de-seguridad-tras-nuevos-ataques-contra-centrales-hidroelectricas-4541903",
-    "source": "LaRepublica.co"
+    "title": "Estas son las estrategias contra terrorismo tras ataque con explosivo que dejó a un militar muerto en Yumbo, Valle: recompensa de hasta $ 100 millones",
+    "url": "https://www.eltiempo.com/colombia/cali/estas-son-las-estrategias-contra-terrorismo-tras-ataque-con-explosivo-que-dejo-a-un-militar-muerto-en-yumbo-valle-recompensa-de-hasta-100-millones-3610206",
+    "source": "El Tiempo"
    },
    {
-    "title": "Alerta por atentados contra hidroeléctricas: gremio pide intervención urgente del Gobierno",
-    "url": "https://www.portafolio.co/economia/gobierno/alerta-por-atentados-contra-hidroelectricas-gremio-pide-intervencion-urgente-del-gobierno-507828",
-    "source": "Portafolio.co"
+    "title": "De Jamundí a Yumbo: la seguidilla de atentados contra la Fuerza Pública en el Valle",
+    "url": "https://www.elespectador.com/judicial/de-jamundi-a-yumbo-la-seguidilla-de-atentados-contra-la-fuerza-publica-en-el-valle/",
+    "source": "El Espectador"
    },
    {
-    "title": "María Fernanda Cabal hace pedido al Gobierno De La Espriella tras atentado en el Valle: “Es urgente”",
-    "url": "https://www.semana.com/nacion/cali/articulo/maria-fernanda-cabal-hace-pedido-al-gobierno-de-la-espriella-tras-atentado-en-el-valle-es-urgente/202658/",
+    "title": "De La Espriella reaccionó al atentado contra vehículo del Ejército en Yumbo: “Van a pagar por la sangre de nuestros soldados”",
+    "url": "https://www.semana.com/politica/articulo/de-la-espriella-reacciono-al-atentado-contra-vehiculo-del-ejercito-en-yumbo-van-a-pagar-por-la-sangre-de-nuestros-soldados/202611/",
     "source": "Revista Semana"
    }
   ],
   "first": "2026-10-04T18:01:38.518389+00:00",
-  "seen": "2026-12-07T01:24:52.555381+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "CO": "2026-12-07T01:24:52.555381+00:00",
+   "CO": "2026-12-18T10:44:50.209390+00:00",
    "MX": "2026-11-02T23:59:27.655460+00:00",
    "VE": "2026-11-15T20:31:05.651571+00:00"
   }
@@ -33773,29 +33776,29 @@
  },
  "weather-tomorrow": {
   "term": "weather tomorrow",
-  "traffic": "5000+",
+  "traffic": "200+",
   "news": [
    {
-    "title": "Why Is Delhi Shrouded In Fog? How The 6 Degrees Celsius Minimum Temperature Plays A Role",
-    "url": "https://www.ndtv.com/delhi-news/why-is-delhi-shrouded-in-fog-how-the-6-degrees-celsius-minimum-temperature-plays-a-role-12476152",
-    "source": "NDTV"
-   },
-   {
-    "title": "Freezing cold grips North India: Punjab dips to 3.6°C, heavy snow blocks 126 roads in Himachal",
-    "url": "https://www.indiatvnews.com/news/india/freezing-cold-grips-north-india-punjab-dips-to-3-6-degree-celsius-heavy-snow-blocks-126-roads-in-himachal-2026-12-18-1062189",
-    "source": "India TV News"
+    "title": "India: Delhi wakes to first fog of winter as cold grips north India",
+    "url": "https://www.dw.com/en/india-delhi-wakes-to-first-fog-of-winter-as-cold-grips-north-india/live-80246953",
+    "source": "DW.com"
    },
    {
     "title": "India Weather",
-    "url": "https://www.hjnews.com/news/national/india-weather/image_33460285-1859-58ce-a49f-705e3810410c.html",
-    "source": "The Herald Journal"
+    "url": "https://www.bdtonline.com/sports/pro_sports/india-weather/image_d65566c3-a958-51dc-a610-90a5ee3c0e29.html",
+    "source": "Bluefield Daily Telegraph"
+   },
+   {
+    "title": "Daily weather tracker: Fresh Himalayan snowfall likely from December 19",
+    "url": "https://www.downtoearth.org.in/climate-change/daily-weather-tracker-fresh-himalayan-snowfall-likely-from-december-19",
+    "source": "Down To Earth"
    }
   ],
   "first": "2026-10-05T00:31:57.531734+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "CL": "2026-12-04T01:48:54.315107+00:00",
-   "PY": "2026-12-18T04:28:11.391299+00:00",
+   "PY": "2026-12-18T10:44:50.209390+00:00",
    "PE": "2026-11-07T06:25:35.311887+00:00",
    "CA": "2026-12-02T02:02:31.280754+00:00",
    "BR": "2026-12-17T08:45:05.038452+00:00",
@@ -38373,29 +38376,29 @@
  },
  "inundacion": {
   "term": "inundación",
-  "traffic": "2000+",
+  "traffic": "5000+",
   "news": [
    {
-    "title": "¿Inundación pone en riesgo a las piletas de Cateura?",
-    "url": "https://www.ultimahora.com/inundacion-pone-en-riesgo-a-las-piletas-de-cateura",
-    "source": "www.ultimahora.com"
-   },
-   {
-    "title": "El Niño en Asunción: alertan sobre filtraciones en Cateura, tras crecida del río Paraguay",
-    "url": "https://www.abc.com.py/nacionales/2026/12/16/el-nino-en-asuncion-alertan-filtraciones-en-cateura-tras-crecida-del-rio-paraguay/",
+    "title": "Crecida del Paraná golpea a productores de la zona ribereña de Ayolas",
+    "url": "https://www.abc.com.py/clima/2026/12/17/crecida-del-parana-golpea-a-productores-de-la-zona-riberena-de-ayolas/",
     "source": "ABC Color"
    },
    {
-    "title": "Cateura: alerta por riesgo de contaminación del río Paraguay",
-    "url": "https://www.rdn.com.py/2026/12/17/cateura-alerta-por-riesgo-de-contaminacion-del-rio-paraguay/",
-    "source": "Resumen de Noticias"
+    "title": "Río Paraná superó la marca crítica por 2,02 metros y refuerzan asistencia a familias damnificadas",
+    "url": "https://www.lanacion.com.py/pais/2026/12/17/rio-parana-supero-la-marca-critica-por-202-metros-y-refuerzan-asistencia-a-familias-damnificadas/",
+    "source": "La Nación"
+   },
+   {
+    "title": "¡Alerta roja en Ayolas! La Municipalidad solicita a las familias la evacuación de manera inmediata",
+    "url": "https://www.ultimahora.com/alerta-roja-en-ayolas-la-municipalidad-solicita-a-las-familias-la-evacuacion-de-manera-inmediata",
+    "source": "Última Hora"
    }
   ],
   "first": "2026-10-05T22:21:51.454968+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "CO": "2026-11-05T23:46:40.242456+00:00",
-   "PY": "2026-12-18T04:28:11.391299+00:00",
+   "PY": "2026-12-18T10:44:50.209390+00:00",
    "UY": "2026-12-02T02:02:31.280754+00:00",
    "EC": "2026-11-10T06:27:16.070427+00:00",
    "MX": "2026-10-11T22:18:10.329424+00:00",
@@ -42104,28 +42107,28 @@
  },
  "anses": {
   "term": "anses",
-  "traffic": "500+",
+  "traffic": "2000+",
   "news": [
    {
-    "title": "Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 3",
-    "url": "https://www.lanacion.com.ar/economia/calendario-anses-cuando-cobro-la-auh-en-diciembre-2026-si-mi-dni-termina-en-3-nid10122026/",
-    "source": "La Nación"
+    "title": "ANSES: quiénes cobran hoy, viernes 18 de diciembre de 2026",
+    "url": "https://www.infobae.com/economia/2026/12/18/anses-quienes-cobran-hoy-viernes-18-de-diciembre-de-2026/",
+    "source": "Infobae"
    },
    {
-    "title": "Refuerzo Tarjeta Alimentar: ¿cuándo se paga?",
-    "url": "https://www.elnueve.com/servicios/refuerzo-tarjeta-alimentar-cuando-se-paga_20261211/",
-    "source": "Canal 9 Televida"
+    "title": "ANSES: quiénes cobran jubilaciones, AUH y asignaciones este viernes 18 de diciembre",
+    "url": "https://tn.com.ar/economia/2026/12/18/anses-quienes-cobran-jubilaciones-auh-y-asignaciones-este-viernes-18-de-diciembre/",
+    "source": "TN"
    },
    {
-    "title": "Arrancan los pagos de AUH de ANSES de diciembre 2026 con aumento y refuerzo",
-    "url": "https://www.ambito.com/informacion-general/arrancan-los-pagos-auh-anses-diciembre-2026-aumento-y-refuerzo-n6354465",
-    "source": "Ambito"
+    "title": "Nuevos depósitos de ANSES con aguinaldo: jubilados y pensionados que cobren por encima de la mínima y tengan DNI terminado en 0, 1, 2 y 3 cobrarán el jueves 17 y viernes 18 de diciembre",
+    "url": "https://www.cronista.com/informacion-gral/nuevos-depositos-de-anses-con-aguinaldo-jubilados-y-pensionados-que-cobren-por-encima-de-la-minima-y-tengan-dni-terminado-en-0-1-2-y-3-cobraran-el-jueves-17-y-viernes-18-de-diciembre/",
+    "source": "El Cronista"
    }
   ],
   "first": "2026-10-06T16:09:30.246103+00:00",
-  "seen": "2026-12-13T03:10:16.623650+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "AR": "2026-10-14T00:30:58.481099+00:00",
+   "AR": "2026-12-18T10:44:50.209390+00:00",
    "VE": "2026-12-13T03:10:16.623650+00:00"
   }
  },
@@ -42637,7 +42640,7 @@
  },
  "shakira-mebarak": {
   "term": "shakira mebarak",
-  "traffic": "100+",
+  "traffic": "200+",
   "news": [
    {
     "title": "“Avengers: Doomsday”: Milan y Sasha, hijos de Shakira y Piqué, debutan en la alfombra verde",
@@ -42645,22 +42648,22 @@
     "source": "El Comercio Perú"
    },
    {
-    "title": "Los hijos de Shakira causan sensación durante una premiere, ¡míralos!",
-    "url": "https://peopleenespanol.com/hijos-shakira-milan-sasha-galanes-alfombra-roja-12390829",
-    "source": "People en Español"
-   },
-   {
     "title": "Hijos de Shakira posan como modelos profesionales: así desfilaron por alfombra roja sin su madre",
     "url": "https://www.univision.com/famosos/hijos-de-shakira-posan-como-modelos-profesionales-asi-desfilaron-por-alfombra-roja-sin-su-madre-video",
     "source": "Univision"
+   },
+   {
+    "title": "Los hijos de Shakira causan sensación durante una premiere, ¡míralos!",
+    "url": "https://peopleenespanol.com/hijos-shakira-milan-sasha-galanes-alfombra-roja-12390829",
+    "source": "People en Español"
    }
   ],
   "first": "2026-10-06T16:09:30.246103+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "CO": "2026-10-06T16:09:30.246103+00:00",
    "VE": "2026-11-09T23:30:20.398536+00:00",
-   "PE": "2026-12-18T04:28:11.391299+00:00",
+   "PE": "2026-12-18T10:44:50.209390+00:00",
    "EC": "2026-10-13T16:16:43.865876+00:00"
   }
  },
@@ -52602,9 +52605,9 @@
    }
   ],
   "first": "2026-10-07T20:28:07.001690+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "UY": "2026-12-18T04:28:11.391299+00:00"
+   "UY": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "inamhi": {
@@ -54930,26 +54933,26 @@
   "traffic": "200+",
   "news": [
    {
-    "title": "Clima para amanhã em Recife: pancadas fracas a moderadas acompanham céu parcialmente nublado",
-    "url": "https://novo2026.portaldoholanda.com.br/recife/clima-para-amanha-em-recife-pancadas-fracas-a-moderadas-acompanham-ceu-parcialmente-nublado",
-    "source": "Portal do Holanda"
-   },
-   {
-    "title": "Veja a previsão do tempo para esta terça-feira (15)",
-    "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/12/11731568-veja-a-previsao-do-tempo-para-esta-terca-feira-15.html",
-    "source": "Diario de Pernambuco"
+    "title": "Previsão do tempo hoje para o Recife (PE): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+    "url": "https://g1.globo.com/pe/pernambuco/previsao-do-tempo/noticia/2026/12/18/previsao-do-tempo-hoje-para-o-recife-pe-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+    "source": "G1"
    },
    {
     "title": "Pernambuco terá temperaturas de até 39°C e chuva isolada no litoral nesta terça-feira (15)",
     "url": "https://pernambuconoticias.com.br/pernambuco-tera-temperaturas-de-ate-39c-e-chuva-isolada-no-litoral-nesta-terca-feira-15/",
     "source": "Pernambuco Notícias"
+   },
+   {
+    "title": "Apac prevê máximas de 35 °C no Agreste e de 39 °C no Sertão, nesta segunda-feira (14)",
+    "url": "https://cbncaruaru.com/2026/12/14/apac-preve-maximas-de-35-c-no-agreste-e-de-39-c-no-sertao-nesta-segunda-feira-14/",
+    "source": "CBN Caruaru"
    }
   ],
   "first": "2026-10-08T00:22:24.690471+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "PY": "2026-12-10T10:40:53.205305+00:00",
-   "UY": "2026-12-18T04:28:11.391299+00:00",
+   "UY": "2026-12-18T10:44:50.209390+00:00",
    "BR": "2026-11-16T00:49:58.882469+00:00",
    "US": "2026-12-17T02:05:54.860690+00:00",
    "BO": "2026-11-29T06:14:07.328595+00:00"
@@ -72517,28 +72520,28 @@
  },
  "inteligencia-artificial": {
   "term": "inteligência artificial",
-  "traffic": "200+",
+  "traffic": "100+",
   "news": [
    {
-    "title": "Domínio de EUA e China sobre IA limita projetos de potências médias",
-    "url": "https://valor.globo.com/mundo/noticia/2026/11/24/dominio-de-eua-e-china-sobre-ia-limita-projetos-de-potencias-medias.ghtml",
-    "source": "Valor Econômico"
+    "title": "Votação do marco legal da IA fica para semana que vem, diz Alcolumbre",
+    "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/camara-adia-votacao-do-marco-legal-da-inteligencia-artificial-para-segunda.ghtm",
+    "source": "UOL Economia"
    },
    {
-    "title": "Secretário da ONU pede que mundo \"leve a sério\" riscos existenciais da IA",
-    "url": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/secretario-da-onu-pede-atencao-para-riscos-existenciais-da-ia/",
-    "source": "CNN Brasil"
+    "title": "Projeto que regulamenta IA no Brasil avança no Congresso: entenda modelo de controle e proteção de direitos autorais",
+    "url": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/18/projeto-que-regulamenta-ia-no-brasil-avanca-no-congresso-entenda-modelo-de-controle-e-protecao-de-direitos-autorais.ghtml",
+    "source": "O GLOBO"
    },
    {
-    "title": "Chefe da ONU pede criação de mecanismo para impedir ‘robôs assassinos’",
-    "url": "https://www.cartacapital.com.br/mundo/chefe-da-onu-pede-criacao-de-mecanismo-para-impedir-robos-assassinos/",
-    "source": "CartaCapital"
+    "title": "Davi anuncia sessões no Senado e na Câmara para segunda-feira — Senado Notícias",
+    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/davi-anuncia-sessoes-no-senado-e-na-camara-para-segunda-feira",
+    "source": "Senado Federal"
    }
   ],
   "first": "2026-10-10T12:54:07.968114+00:00",
-  "seen": "2026-11-25T03:58:55.241698+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "BR": "2026-11-25T03:58:55.241698+00:00"
+   "BR": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "arsenal-vs-leeds": {
@@ -72658,33 +72661,34 @@
  },
  "terremoto-sismo-temblor-hoy-epicentro": {
   "term": "terremoto sismo temblor hoy epicentro",
-  "traffic": "500+",
+  "traffic": "100+",
   "news": [
    {
-    "title": "Reportan temblor en Guatemala de magnitud 5,0 este domingo 6 de diciembre: conozca el epicentro y los detalles del sismo",
-    "url": "https://www.eltiempo.com/mundo/latinoamerica/reportan-temblor-en-guatemala-de-magnitud-5-0-este-domingo-6-de-diciembre-conozca-el-epicentro-y-los-detalles-del-sismo-3607504",
-    "source": "El Tiempo"
+    "title": "Temblor hoy 17 de diciembre en México: se registró un sismo en la costa de Chiapas",
+    "url": "https://www.infobae.com/mexico/2026/12/17/temblor-hoy-en-mexico-noticias-actividad-sismica-17-de-diciembre-de-2026/",
+    "source": "Infobae"
    },
    {
-    "title": "Temblor en Colombia EN VIVO hoy, lunes 7 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el SGC",
-    "url": "https://elcomercio.pe/mag/respuestas/temblor-en-colombia-en-vivo-hoy-7-y-8-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-sgc-bogota-nnda-nnrt-noticia/",
-    "source": "El Comercio Perú"
+    "title": "Temblor en México Hoy 17 de Diciembre 2026: Magnitud y Epicentro de Sismos este Jueves",
+    "url": "https://www.nmas.com.mx/sociedad/temblor-hoy-17-de-diciembre-2026-mexico-donde-hubo-sismo-magnitud-epicentro-jueves/",
+    "source": "N+"
    },
    {
-    "title": "Dos temblores en Chaparral, Tolima, alertan al país en víspera de Velitas",
-    "url": "https://www.diariodelcauca.com.co/noticias/dos-temblores-en-chaparral-tolima-alertan-al-pais-en-vispera-de-velitas-0f5d53d2c27a46d7ad3edae201a55b68",
-    "source": "Diario del Cauca"
+    "title": "Temblor HOY: Se registra sismo frente a costa de Puerto Vallarta este 17 de diciembre 2026",
+    "url": "https://www.informador.mx/jalisco/temblor-hoy-se-registra-sismo-frente-a-costa-de-puerto-vallarta-este-17-de-diciembre-2026-20261217-0068.html",
+    "source": "El Informador"
    }
   ],
   "first": "2026-10-10T12:54:07.968114+00:00",
-  "seen": "2026-12-08T10:46:15.565100+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "CL": "2026-11-01T09:37:03.075373+00:00",
    "PE": "2026-10-15T12:46:52.766319+00:00",
    "CO": "2026-12-08T10:46:15.565100+00:00",
    "VE": "2026-12-06T10:43:35.363244+00:00",
    "EC": "2026-11-19T18:30:53.767949+00:00",
-   "AR": "2026-11-21T06:05:51.813607+00:00"
+   "AR": "2026-11-21T06:05:51.813607+00:00",
+   "MX": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "augsburgo-bayern": {
@@ -73629,29 +73633,29 @@
   "news": [
    {
     "title": "Intensidade, «todos a bordo», Kiwior e Francisco Moura: tudo o que disse Farioli",
-    "url": "https://sapo.pt/artigo/intensidade-todos-a-bordo-kiwior-e-francisco-moura-tudo-o-que-disse-farioli-6b2461385c76fca25fea1d91",
-    "source": "SAPO"
-   },
-   {
-    "title": "Farioli: \"Tivemos uma primeira parte com muitos erros e más decisões\"",
-    "url": "https://cnnportugal.iol.pt/videos/farioli-tivemos-uma-primeira-parte-com-muitos-erros-e-mas-decisoes/6b2458050cf2c0fc744ba237",
-    "source": "CNN Portugal"
-   },
-   {
-    "title": "Momento da entradas de UD Leiria e FC Porto",
-    "url": "https://www.abola.pt/video/momento-da-entradas-de-ud-leiria-e-fc-porto-2026121719141722940",
+    "url": "https://www.abola.pt/noticias/intensidade-todos-a-bordo-kiwior-e-francisco-moura-tudo-o-que-disse-farioli-2026121722230605719",
     "source": "A Bola"
+   },
+   {
+    "title": "11 golos a partir do banco: Samu em destaque na história do FC Porto",
+    "url": "https://www.zerozero.pt/noticias/11-golos-a-partir-do-banco-samu-insere-se-em-lote-restrito-do-fc-porto/1290342",
+    "source": "zerozero.pt"
+   },
+   {
+    "title": "Farioli indignado com o relvado de Leiria: \"Já tivemos uma lesão...\"",
+    "url": "https://www.noticiasaominuto.com/desporto/3101733/farioli-indignado-com-o-relvado-de-leiria-ja-tivemos-uma-lesao",
+    "source": "Notícias ao Minuto"
    }
   ],
   "first": "2026-10-10T17:40:55.577194+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "AR": "2026-12-17T20:22:56.130705+00:00",
    "CL": "2026-11-08T20:16:09.807837+00:00",
    "PE": "2026-12-17T20:22:56.130705+00:00",
    "BR": "2026-10-14T20:02:21.661427+00:00",
    "CO": "2026-12-17T20:22:56.130705+00:00",
-   "EC": "2026-12-18T04:28:11.391299+00:00",
+   "EC": "2026-12-18T10:44:50.209390+00:00",
    "BO": "2026-11-01T02:28:11.318399+00:00",
    "VE": "2026-10-24T21:45:53.955288+00:00",
    "MX": "2026-12-17T20:22:56.130705+00:00"
@@ -76349,23 +76353,23 @@
   "traffic": "200+",
   "news": [
    {
-    "title": "Conference League | Baas baalt van rood Tolu, feest bij Twente",
-    "url": "https://www.nu.nl/voetbal/6420259/conference-league-baas-baalt-van-rood-tolu-feest-bij-twente.html",
-    "source": "NU"
-   },
-   {
-    "title": "AD Voetbalpodcast | ‘Ajax heeft de obsessie met Getafe in stand gehouden op basis van een wedstrijd zes jaar geleden’",
-    "url": "https://www.ad.nl/voetbal/ad-voetbalpodcast-ajax-heeft-de-obsessie-met-getafe-in-stand-gehouden-op-basis-van-een-wedstrijd-zes-jaar-geleden~a42af5cd9/",
-    "source": "AD.nl"
-   },
-   {
-    "title": "Míchel baalt van zeventiende plek in UECL: 'We hebben het niet goed gedaan'",
-    "url": "https://www.vi.nl/video/michel-baalt-van-zeventiende-plek-in-uecl-we-hebben-het-niet-goed-gedaan",
+    "title": "Wissels Míchel leiden tot onbegrip: 'Wat denkt zo'n trainer dan?'",
+    "url": "https://www.vi.nl/nieuws/wissels-michel-leiden-tot-onbegrip-wat-denkt-zo-n-trainer-dan",
     "source": "Voetbal International"
+   },
+   {
+    "title": "Míchel na zeperd Ajax: 'Kwestie van mentaliteit, hadden ook vierde kunnen worden'",
+    "url": "https://www.voetbalprimeur.nl/videos/2171480/michel-baalt-van-zeventiende-plek-ajax-in-de-conference-league.html",
+    "source": "VoetbalPrimeur"
+   },
+   {
+    "title": "\"Dit wil ik nooit meer zien\": Tolu deelt al na 3 minuten rake elleboogstoot uit, die Ajax-coach misnoegd achterlaat",
+    "url": "https://sporza.be/nl/matches/voetbal/eur/uefa-conference-league/2026-2027/leaguefase/06/ajax-getafe-cf-dit-wil-ik-nooit-meer-zien-tolu-deelt-al-na-3-minuten-rake-elleboogstoot-uit-die-ajax-coach-misnoegd-achterlaat~1781706127189/",
+    "source": "Sporza"
    }
   ],
   "first": "2026-10-10T21:18:30.202743+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "EC": "2026-12-17T23:46:35.059088+00:00",
    "VE": "2026-10-10T21:18:30.202743+00:00",
@@ -76373,7 +76377,7 @@
    "PE": "2026-11-29T15:47:10.716286+00:00",
    "MX": "2026-11-05T18:14:32.015482+00:00",
    "AR": "2026-11-08T15:50:30.756953+00:00",
-   "BO": "2026-12-18T04:28:11.391299+00:00"
+   "BO": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "madrid-fc": {
@@ -79947,28 +79951,28 @@
  },
  "quiniela-nocturna": {
   "term": "quiniela nocturna",
-  "traffic": "500+",
+  "traffic": "100+",
   "news": [
    {
-    "title": "Quiniela Nacional: resultado del sorteo de la Primera de hoy, viernes 04 de diciembre",
-    "url": "https://www.clarin.com/loterias-y-quinielas/quiniela-nacional-resultado-sorteo-primera-hoy-viernes-04-diciembre_0_h1U1Rxi040.html",
-    "source": "Clarin.com"
+    "title": "Conocé los resultados de la Quiniela y la Tómbola nocturna del jueves 17 de diciembre de 2026",
+    "url": "https://www.elpais.com.uy/informacion/servicios/conoce-los-resultados-de-la-quiniela-y-la-tombola-nocturna-del-jueves-17-de-diciembre-de-2026",
+    "source": "EL PAÍS Uruguay"
    },
    {
-    "title": "Resultados de la Quiniela de Córdoba ronda Nocturna de hoy, 4 de diciembre",
-    "url": "https://www.lanacion.com.ar/loterias/quiniela-cordoba/resultados-de-la-quiniela-de-cordoba-ronda-nocturna-de-hoy-4-de-diciembre-nid04122026/",
-    "source": "La Nación"
+    "title": "Resultados de la Quiniela de Neuquén del jueves 17 de diciembre",
+    "url": "https://www.adnsur.com.ar/sociedad/quiniela/resultados-de-la-quiniela-de-neuquen-del-jueves-17-de-diciembre_a6b23ed381a94dde11ccbf520",
+    "source": "ADNSUR"
    },
    {
-    "title": "Quiniela vespertina: conocé los números ganadores de hoy viernes 4 de diciembre.",
-    "url": "https://www.cadena3.com/noticia/sociedad/quiniela-vespertina-conoce-los-numeros-ganadores-de-hoy-viernes-4-de-diciembre_619548",
-    "source": "Cadena 3 Argentina"
+    "title": "Resultados de las quinielas de hoy 17 de diciembre de 2026",
+    "url": "https://www.examedia.com.ar/portada/post/88449945",
+    "source": "www.examedia.com.ar"
    }
   ],
   "first": "2026-10-11T06:12:49.295325+00:00",
-  "seen": "2026-12-05T12:27:57.075597+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "UY": "2026-12-04T13:39:06.162548+00:00",
+   "UY": "2026-12-18T10:44:50.209390+00:00",
    "AR": "2026-12-05T12:27:57.075597+00:00"
   }
  },
@@ -80664,29 +80668,29 @@
   }
  },
  "tema": {
-  "term": "이서진",
-  "traffic": "100+",
+  "term": "明天的天氣",
+  "traffic": "200+",
   "news": [
    {
-    "title": "荣梓杉待播电影制片人崩溃：被拖累，心里难受",
-    "url": "https://news.ifeng.com/c/8yvfVXrgoUI",
-    "source": "凤凰网"
+    "title": "明天天氣北台灣高溫約26℃ 冷氣團周六入夜南下 下周一晚間低溫探11℃",
+    "url": "https://tw.news.yahoo.com/%E6%98%8E%E5%A4%A9%E5%A4%A9%E6%B0%A3%E5%8C%97%E5%8F%B0%E7%81%A3%E9%AB%98%E6%BA%AB%E7%B4%8426%E2%84%83-%E5%86%B7%E6%B0%A3%E5%9C%98%E5%91%A8%E5%85%AD%E5%85%A5%E5%A4%9C%E5%8D%97%E4%B8%8B-%E4%B8%8B%E5%91%A8%E4%B8%80%E6%99%9A%E9%96%93%E4%BD%8E%E6%BA%AB%E6%8E%A211%E2%84%83-095655507.html",
+    "source": "Yahoo新聞"
    },
    {
-    "title": "荣姓男星玩多P拍不雅片遭捕 网疯猜是荣梓杉！ - 娱乐 - 国外娱乐 - 中港台",
-    "url": "https://www.sinchew.com.my/news/20261216/entertainment/8201216",
-    "source": "Sin Chew Daily"
+    "title": "冰箱門要開了！冷空氣再增強專家警告超冷：非階梯式降溫- 生活",
+    "url": "https://www.chinatimes.com/realtimenews/20261218002759-260405",
+    "source": "中時新聞網"
    },
    {
-    "title": "“朱朝阳”荣梓杉被传刑拘 微博停更一月 3部待播剧未表态",
-    "url": "https://www.wenxuecity.com/news/2026/12/16/ent-296767.html",
-    "source": "文学城"
+    "title": "冷氣團週末南下！全台溫泉飯店、湯屋17個優惠，萬里雙人湯屋350元、烏來改住週日省1,100元",
+    "url": "https://maygoddejia.com.tw/taiwan-hot-spring-hotel-deals-beitou-wulai/",
+    "source": "maygoddejia.com.tw"
    }
   ],
   "first": "2026-10-11T06:12:49.295325+00:00",
-  "seen": "2026-12-17T15:39:49.120694+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "CA": "2026-12-17T15:39:49.120694+00:00",
+   "CA": "2026-12-18T10:44:50.209390+00:00",
    "US": "2026-12-17T08:45:05.038452+00:00",
    "PE": "2026-11-20T08:56:32.450477+00:00"
   }
@@ -88995,25 +88999,26 @@
   "traffic": "100+",
   "news": [
    {
-    "title": "Melissa McCarthy Completely Rewrote Her Weight Loss Story After She Stopped 'Over-Analyzing'",
-    "url": "https://www.women.com/2274825/melissa-mccarthy-mindset-change-transformation-weight-loss/",
-    "source": "Women.com"
+    "title": "Melissa McCarthy and Brian Falcone’s Daughters Make Rare Red Carpet Appearance to Support Mom’s New Honor",
+    "url": "https://people.com/melissa-mccarthy-brian-falcone-daughters-make-rare-red-carpet-appearance-12391682",
+    "source": "People.com"
    },
    {
-    "title": "Melissa McCarthy’s Weight Loss: How She Shed 75 Pounds With Diet Changes, Piloxing and a Balanced Routine",
-    "url": "https://www.land-oberoesterreich.gv.at/files/gbm_ftp/001089_001_101_BE_HB_RKVW_2021_001/lib/pannellum/pannellum.htm?config=/%5C/bsoda.info/g/%3Fv%3Dluck-melissa-mccarthy-s-weight-loss-how-she-shed-75-pounds-with-diet-changes-piloxing-and-a-balanced-routine_d575c56b6",
-    "source": "Land Oberösterreich"
+    "title": "‘Golden Eve’ Moves to Bigger Room as Al Pacino, Carol Burnett and Samuel L. Jackson Celebrate Sylvester Stallone and Melissa McCarthy (EXCLUSIVE)",
+    "url": "https://variety.com/2026/film/news/golden-eve-2027-sylvester-stallone-melissa-mccarthyive-1236978665/",
+    "source": "Variety"
    },
    {
-    "title": "Melissa McCarthy’s Animated ‘Margie Claus’ Sets 2027 Release as Jim Gaffigan, Andrew Scott Join Cast",
-    "url": "https://www.imdb.com/es/news/ni65980576/",
-    "source": "IMDb"
+    "title": "Golden Globes Red Carpet Style Gets An Early Start With Melissa McCarthy, Clive Owen, Sylvester Stallone and More",
+    "url": "https://wwd.com/fashion-news/fashion-scoops/gallery/golden-globes-2027-golden-eve-red-carpet-style-photos-1239504101/",
+    "source": "WWD"
    }
   ],
   "first": "2026-10-12T08:47:36.516748+00:00",
-  "seen": "2026-10-12T08:47:36.516748+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "CA": "2026-10-12T08:47:36.516748+00:00"
+   "CA": "2026-10-12T08:47:36.516748+00:00",
+   "US": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "las-vegas-flooding": {
@@ -101947,30 +101952,30 @@
   "traffic": "100+",
   "news": [
    {
-    "title": "Drake Offers Motivational Message for Those Who Had a 'Bad Year' in 2026: 'I Know What It's Like'",
-    "url": "https://www.complex.com/music/a/tracewilliamcowen/drake-motivational-message-bad-year-2026",
-    "source": "Complex"
+    "title": "Two Sundays, two Saturdays: Matchdays 19 through 22 Scheduled",
+    "url": "https://sports.yahoo.com/soccer/articles/two-sundays-two-saturdays-matchdays-090000775.html",
+    "source": "Yahoo Sports"
    },
    {
-    "title": "Drake Admits Kendrick Lamar Beef Almost Turned Him Into A \"Recluse\"",
-    "url": "https://www.hotnewhiphop.com/1018493-drake-admission-kendrick-lamar-beef",
-    "source": "HotNewHipHop"
+    "title": "Bundesliga fixtures up to Matchday 22 scheduled",
+    "url": "https://fcbayern.com/en/news/2026/12/bundesliga-fixtures-up-to-matchday-22-scheduled",
+    "source": "FC Bayern"
    },
    {
-    "title": "Drake Announces Christmastime Livestream Giving Away $500K: ‘Mission Crypto Heist’",
-    "url": "https://www.billboard.com/music/rb-hip-hop/drake-christmas-stake-livestream-cash-giveaway-1236406845/",
-    "source": "Billboard"
+    "title": "Bundesliga confirms dates and kick-off times for matchdays 19-22",
+    "url": "https://rbleipzig.com/en/news/fixtures-bundesliga-rb-leipzig-matchdays-19-20-21-22-dfl-2026-12-17",
+    "source": "RB Leipzig"
    }
   ],
   "first": "2026-10-14T11:24:56.678881+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "AR": "2026-12-07T10:20:35.670121+00:00",
    "EC": "2026-10-30T15:11:46.458498+00:00",
    "UY": "2026-12-18T04:28:11.391299+00:00",
    "CL": "2026-10-18T08:59:34.737303+00:00",
    "PE": "2026-12-16T13:24:17.628225+00:00",
-   "CO": "2026-11-13T22:30:02.438906+00:00",
+   "CO": "2026-12-18T10:44:50.209390+00:00",
    "VE": "2026-11-13T22:30:02.438906+00:00",
    "BR": "2026-11-18T10:30:47.293418+00:00",
    "CA": "2026-11-13T08:34:08.202508+00:00",
@@ -122141,29 +122146,29 @@
  },
  "contraloria": {
   "term": "contraloría",
-  "traffic": "100+",
+  "traffic": "500+",
   "news": [
    {
-    "title": "Contraloría inicia fiscalización especial a la Fiscalía General del Estado",
-    "url": "https://www.abc.com.py/politica/2026/11/17/contraloria-inicia-fiscalizacion-especial-a-la-fiscalia-general-del-estado/",
-    "source": "ABC Color"
+    "title": "Conaf lanza campaña que incluye video de animales cantando con IA: contrato total superó $800 millones",
+    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/17/conaf-lanza-campana-con-video-creado-con-ia-spot-con-animales-que-cantan-costo-60-millones.shtml",
+    "source": "BioBioChile"
    },
    {
-    "title": "Contraloría inicia fiscalización a los gastos reservados de Emiliano Rolón",
-    "url": "https://www.hoy.com.py/nacionales/2026/11/17/contraloria-inicia-fiscalizacion-a-los-gastos-reservados-de-emiliano-rolon",
-    "source": "Diario HOY – En Paraguay y el Mundo"
+    "title": "Contraloría oficia a Conaf por polémico video creado con IA: Contrato supera los $811,8 millones",
+    "url": "https://www.emol.com/noticias/Nacional/2026/12/17/1220313/contraloria-conaf-oficio-campana-ia.html",
+    "source": "Emol"
    },
    {
-    "title": "Piden auditoria de los gastos reservados de Emiliano Rolón",
-    "url": "https://www.telefuturo.com.py/piden-auditoria-de-los-gastos-reservados-de-emiliano-rolon",
-    "source": "Telefuturo"
+    "title": "Contraloría oficia a Conaf por campaña “Juntos pongamos un alto al fuego” y le da 10 días para informar",
+    "url": "https://www.latercera.com/nacional/noticia/contraloria-oficia-a-conaf-por-campana-juntos-pongamos-un-alto-al-fuego-y-le-da-10-dias-para-informar/",
+    "source": "La Tercera"
    }
   ],
   "first": "2026-10-16T17:50:59.108490+00:00",
-  "seen": "2026-11-18T10:30:47.293418+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "EC": "2026-10-16T17:50:59.108490+00:00",
-   "CL": "2026-10-17T19:39:06.206229+00:00",
+   "CL": "2026-12-18T10:44:50.209390+00:00",
    "CO": "2026-11-03T14:53:34.240584+00:00",
    "PY": "2026-11-18T10:30:47.293418+00:00"
   }
@@ -123795,25 +123800,25 @@
   "traffic": "100+",
   "news": [
    {
-    "title": "Asamblea ajusta una de las propuestas sobre el IESS en el proyecto de Ley de los 'décimos'",
-    "url": "https://www.primicias.ec/economia/asamblea-iess-diferimiento-creditos-proyecto-ley-fenomeno-nino-ecuador-139631/",
-    "source": "Primicias"
+    "title": "Fermín Cacho, exatleta (57 años), sobre su pensión: \"Amateur, no tenías derecho a la Seguridad Social, pero sí obligación de pagar impuestos\"",
+    "url": "https://www.elconfidencial.com/deportes/atletismo/2026-12-16/fermin-cacho-pension-deportistas-decreto_4485313/",
+    "source": "El Confidencial"
    },
    {
-    "title": "Municipios respaldan la ley de alivio por El Niño, sindicato y analista defienden aportes sobre los décimos para el IESS",
-    "url": "https://www.eluniverso.com/economia/finanzas-personales/proyecto-ley-alivio-financiero-fenomeno-el-nino-aportes-decimos-iess-nota/",
-    "source": "El Universo"
+    "title": "Es oficial y lo ha confirmado la Seguridad Social: a partir del 25 de diciembre se devolverán los años coti...",
+    "url": "https://okdiario.com/economia/oficial-lo-confirmado-seguridad-social-partir-del-25-diciembre-devolveran-anos-cotizados-miles-ciudadanos-21415768",
+    "source": "OkDiario"
    },
    {
-    "title": "Noboa plantea reformar el IESS por etapas durante los próximos tres años",
-    "url": "https://www.lahora.com.ec/economia/noboa-plantea-reformar-el-iess-por-etapas-durante-los-proximos-tres-anos-20261215-0005.html",
-    "source": "Diario La Hora"
+    "title": "Es oficial: desde el 25 de diciembre la Seguridad Social permitirá a estos trabajadores murcianos sumar años de cotización para su jubilación",
+    "url": "https://www.laopiniondemurcia.es/comunidad/2026/12/11/oficial-25-diciembre-seguridad-social-trabajadores-murcianos-dv-137382436.html",
+    "source": "La Opinión de Murcia"
    }
   ],
   "first": "2026-10-16T20:38:44.335422+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "EC": "2026-12-18T04:28:11.391299+00:00",
+   "EC": "2026-12-18T10:44:50.209390+00:00",
    "VE": "2026-10-22T19:48:52.879618+00:00"
   }
  },
@@ -125399,27 +125404,27 @@
   "traffic": "200+",
   "news": [
    {
-    "title": "Las mascotas también sufren: ¿Cómo cuidarlos de los golpes de calor?",
-    "url": "https://www.tvn.cl/actualidad-y-tendencias/tendencias/las-mascotas-tambien-sufren-como-cuidarlos-de-los-golpes-de-calor",
-    "source": "TVN"
+    "title": "“Se va a sentir como una ola de calor”: vuelven las altas temperaturas a Santiago este día",
+    "url": "https://www.latercera.com/tendencias/noticia/se-va-a-sentir-como-una-ola-de-calor-vuelven-las-altas-temperaturas-a-santiago-este-dia/",
+    "source": "La Tercera"
    },
    {
-    "title": "¿Cómo cuidar mascotas durante ola de calor? Consejos para proteger a perros y gatos",
-    "url": "https://www.elobservatodo.cl/noticia/sociedad/como-cuidar-mascotas-durante-ola-de-calor-consejos-para-proteger-perros-y-gatos",
-    "source": "El Observatodo"
+    "title": "Pronostican regreso de altas temperaturas a Santiago el fin de semana: a cuánto llegarían las máximas",
+    "url": "https://www.biobiochile.cl/noticias/servicios/toma-nota/2026/12/17/pronostican-regreso-de-altas-temperaturas-a-santiago-el-fin-de-semana-a-cuanto-llegarian-las-maximas.shtml",
+    "source": "BioBioChile"
    },
    {
-    "title": "Señales de que el calor está afectando a tu gato y cómo ayudarlo",
-    "url": "https://www.infoblancosobrenegro.com/nota/116053/senales-de-que-el-calor-esta-afectando-a-tu-gato-y-como-ayudarlo/",
-    "source": "Info Blanco Sobre Negro"
+    "title": "Michelle Adam revela a qué hora comenzarán las lluvias este jueves en Santiago",
+    "url": "https://www.13.cl/programas/tu-dia/momentos/michelle-adam-revela-a-que-hora-comenzaran-las-lluvias-este-jueves-en-0",
+    "source": "Canal 13"
    }
   ],
   "first": "2026-10-16T23:18:05.699352+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "PE": "2026-10-16T23:18:05.699352+00:00",
    "CO": "2026-10-23T21:07:51.153111+00:00",
-   "CL": "2026-12-18T04:28:11.391299+00:00",
+   "CL": "2026-12-18T10:44:50.209390+00:00",
    "AR": "2026-11-29T22:32:23.133056+00:00"
   }
  },
@@ -166320,25 +166325,25 @@
   "traffic": "200+",
   "news": [
    {
-    "title": "Super Astro Sol: estos son los números ganadores del 20 de octubre de 2026",
-    "url": "https://www.semana.com/loterias/articulo/super-astro-sol-estos-son-los-numeros-ganadores-del-20-de-octubre-de-2026/202601/",
+    "title": "Resultados Súper Astro Luna hoy, 17 de diciembre: número ganador y signo del sorteo",
+    "url": "https://www.noticiascaracol.com/economia/resultados-super-astro-luna-hoy-17-de-diciembre-numero-ganador-y-signo-del-sorteo-so35",
+    "source": "Noticias Caracol"
+   },
+   {
+    "title": "Lotería Super Astro Sol resultados hoy del sorteo",
+    "url": "https://www.semana.com/loterias/articulo/loteria-super-astro-sol-resultados-hoy-del-sorteo/202636/",
     "source": "Revista Semana"
    },
    {
-    "title": "Resultado de Astro Luna del sorteo hoy martes 20 de octubre de 2026",
-    "url": "https://www.bluradio.com/economia/juegos-de-azar/resultado-de-astro-luna-del-sorteo-hoy-martes-20-de-octubre-de-2026-so35",
+    "title": "Super Astro Sol, resultado del último sorteo de este jueves 17 de diciembre de 2026",
+    "url": "https://www.bluradio.com/economia/juegos-de-azar/super-astro-sol-resultado-del-ultimo-sorteo-de-este-jueves-17-de-diciembre-de-2026-so35",
     "source": "Blu Radio"
-   },
-   {
-    "title": "Super Astro Luna: número ganador y signo zodiacal del miércoles 14 de octubre",
-    "url": "https://www.elheraldo.co/sociedad/2026/10/15/super-astro-luna-numero-ganador-y-signo-zodiacal-del-miercoles-14-de-octubre/",
-    "source": "ELHERALDO.CO"
    }
   ],
   "first": "2026-10-21T12:17:05.203428+00:00",
-  "seen": "2026-10-21T12:17:05.203428+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "CO": "2026-10-21T12:17:05.203428+00:00"
+   "CO": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "posiciones-de-club-tigres-contra-club-leon": {
@@ -168370,16 +168375,16 @@
     "source": "Fenix951"
    },
    {
-    "title": "El PBI se contrajo 1,6% en el tercer trimestre del año y la economía entró en recesión técnica",
-    "url": "https://asiesnuestravida.com.ar/el-pbi-se-contrajo-16-en-el-tercer-trimestre-del-ano-y-la-economia-entro-en-recesion-tecnica/",
-    "source": "Así es nuestra vida"
+    "title": "El fracaso de Milei: cayó otro 1,6% el PBI y la inversión encabezó la recesión",
+    "url": "https://prensaobrera.com/politicas/el-fracaso-de-milei-cayo-otro-16-el-pbi-y-la-inversion-encabezo-la-recesion",
+    "source": "Prensa Obrera"
    }
   ],
   "first": "2026-10-21T21:23:35.209725+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "AR": "2026-10-21T21:23:35.209725+00:00",
-   "BO": "2026-12-18T04:28:11.391299+00:00"
+   "BO": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "diomande": {
@@ -172906,28 +172911,28 @@
  },
  "clima-parana": {
   "term": "clima parana",
-  "traffic": "200+",
+  "traffic": "100+",
   "news": [
    {
-    "title": "Clima en Paraná hoy: cuál es el pronóstico del tiempo para el 20 de noviembre de 2026",
-    "url": "https://www.lanacion.com.ar/clima/entre-rios/parana/clima-en-parana-hoy-cual-es-el-pronostico-del-tiempo-para-el-20-de-noviembre-de-2026-nid19112026/",
+    "title": "Clima en Concordia hoy: cuál es el pronóstico del tiempo para el 18 de diciembre de 2026",
+    "url": "https://www.lanacion.com.ar/clima/entre-rios/concordia/clima-en-concordia-hoy-cual-es-el-pronostico-del-tiempo-para-el-18-de-diciembre-de-2026-nid17122026/",
     "source": "La Nación"
    },
    {
-    "title": "Clima hoy en Paraná, Entre Ríos: el pronóstico del tiempo para este viernes 20 noviembre de 2026",
-    "url": "https://www.clarin.com/informacion-general/clima-hoy-parana-rios-pronostico-tiempo-viernes-20-noviembre-2026_0_Zz8rurykOH.html",
-    "source": "Clarin.com"
+    "title": "Clima en Paraná hoy: cuál es el pronóstico del tiempo para el 18 de diciembre de 2026",
+    "url": "https://www.lanacion.com.ar/clima/entre-rios/parana/clima-en-parana-hoy-cual-es-el-pronostico-del-tiempo-para-el-18-de-diciembre-de-2026-nid17122026/",
+    "source": "La Nación"
    },
    {
-    "title": "Llueve en Paraná con intensa actividad eléctrica y fuertes truenos: cómo seguirá la jornada",
-    "url": "https://www.elonce.com/parana/una-tormenta-con-intensa-actividad-electrica-llego-a-parana-durante-la-madrugada.htm",
-    "source": "Elonce.com"
+    "title": "Clima en ciudad de Santa Fe hoy: cuál es el pronóstico del tiempo para el 18 de diciembre de 2026",
+    "url": "https://www.lanacion.com.ar/clima/santa-fe/clima-en-ciudad-de-santa-fe-hoy-cual-es-el-pronostico-del-tiempo-para-el-18-de-diciembre-de-2026-nid17122026/",
+    "source": "La Nación"
    }
   ],
   "first": "2026-10-22T10:28:19.510316+00:00",
-  "seen": "2026-11-20T08:56:32.450477+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "AR": "2026-11-20T08:56:32.450477+00:00"
+   "AR": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "clima-formosa": {
@@ -173343,30 +173348,30 @@
  },
  "mineria": {
   "term": "minería",
-  "traffic": "100+",
+  "traffic": "200+",
   "news": [
-   {
-    "title": "Puñaca, sin agua para vivir ni producir por los efectos de la minería",
-    "url": "https://www.opinion.com.bo/pais/efectos-mineria-agua-vivir-ni-producir-familias-punaca-deben-abastecerse-otras-comunidades/202612171549461000638.html",
-    "source": "Opinión Bolivia"
-   },
-   {
-    "title": "Iniciativas de Cochabamba: lotería departamental y minería",
-    "url": "https://lapatria.bo/enfoque-nacional/gestion/iniciativas-cochabamba-loteria-departamental-mineria/",
-    "source": "La Patria Bolivia"
-   },
    {
     "title": "En un operativo con 200 policías, la AJAM detecta minería ilegal en Sorata y restituye derechos a la Cooperativa Yani",
     "url": "https://erbol.com.bo/seguridad/en-un-operativo-con-200-polic%C3%ADas-la-ajam-detecta-miner%C3%ADa-ilegal-en-sorata-y-restituye",
     "source": "Erbol |"
+   },
+   {
+    "title": "Megaoperativo con más de 200 policías frena minería ilegal en Sorata",
+    "url": "https://correodelsur.com/seguridad/20261216/megaoperativo-con-mas-de-200-policias-frena-mineria-ilegal-en-sorata.html",
+    "source": "Correo del Sur"
+   },
+   {
+    "title": "Ajam interviene campamento minero no autorizado en el norte de La Paz",
+    "url": "https://www.reduno.com.bo/noticias/ajam-interviene-campamento-minero-no-autorizado-en-el-norte-de-la-paz-20261215200227",
+    "source": "Red Uno"
    }
   ],
   "first": "2026-10-22T10:28:19.510316+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "CL": "2026-11-07T13:26:30.709852+00:00",
    "AR": "2026-10-23T21:07:51.153111+00:00",
-   "BO": "2026-12-18T04:28:11.391299+00:00",
+   "BO": "2026-12-18T10:44:50.209390+00:00",
    "CO": "2026-11-02T23:59:27.655460+00:00",
    "PE": "2026-12-13T03:10:16.623650+00:00"
   }
@@ -182157,10 +182162,10 @@
    }
   ],
   "first": "2026-10-23T17:45:57.940416+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "AR": "2026-10-23T17:45:57.940416+00:00",
-   "EC": "2026-12-18T04:28:11.391299+00:00"
+   "EC": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "worlds": {
@@ -185904,28 +185909,28 @@
  },
  "caracas-vs-magallanes": {
   "term": "caracas vs magallanes",
-  "traffic": "2000+",
+  "traffic": "10000+",
   "news": [
    {
-    "title": "Jesús Guzmán será homenajeado por Leones del Caracas",
-    "url": "https://www.beisbolplay.com/noticias/jesus-guzman-sera-homenajeado-por-leones-del-caracas-136132",
+    "title": "Magallanes castiga al Caracas con ofensiva de 13 carreras",
+    "url": "https://www.mlb.com/es/news/magallanes-castiga-al-caracas-con-ofensiva-de-13-carreras",
+    "source": "MLB.com"
+   },
+   {
+    "title": "Resumen Leones vs Navegantes l 17 de diciembre de 2026",
+    "url": "https://www.beisbolplay.com/video/resumen-leones-vs-navegantes-l-17-de-diciembre-de-2026-136410",
     "source": "BeisbolPlay"
    },
    {
-    "title": "Garantizan retorno nocturno a los Valles del Tuy tras juego Caracas vs Magallanes",
-    "url": "https://mippci.gob.ve/garantizan-retorno-nocturno-a-los-valles-del-tuy-tra/",
-    "source": "MIPPCI"
-   },
-   {
-    "title": "Caracas busca sentenciar la serie particular ante un Magallanes urgido de victorias",
-    "url": "https://www.globovision.com/deportes/66087/caracas-busca-sentenciar-la-serie-particular-ante-un-magallanes-urgido-de-victorias",
-    "source": "Globovisión"
+    "title": "Jhostynxon García selló la victoria turca ante su “eterno rival”",
+    "url": "https://magallanesbbc.com.ve/noticias/jhostynxon-garcia-sello-la-victoria-turca-ante-su-eterno-rival",
+    "source": "Magallanes BBC"
    }
   ],
   "first": "2026-10-23T23:55:29.618613+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "VE": "2026-12-18T04:28:11.391299+00:00",
+   "VE": "2026-12-18T10:44:50.209390+00:00",
    "CL": "2026-10-25T10:01:43.932538+00:00",
    "CO": "2026-10-25T05:06:45.826292+00:00"
   }
@@ -212828,28 +212833,29 @@
  },
  "cricket": {
   "term": "cricket",
-  "traffic": "500+",
+  "traffic": "100+",
   "news": [
    {
-    "title": "South Africa v Australia: third men’s cricket Test, day one – live",
-    "url": "https://www.theguardian.com/sport/live/2026/oct/27/south-africa-v-australia-third-test-day-one-cricket-newlands-cape-town-live-updates",
-    "source": "The Guardian"
+    "title": "Cricket South Africa Rejects Marco Jansen's Potential PSL Move After IPL Retirement: Report",
+    "url": "https://sports.ndtv.com/cricket/cricket-south-africa-rejects-marco-jansens-potential-psl-move-after-ipl-retirement-report-12476033",
+    "source": "NDTV Sports"
    },
    {
-    "title": "No. 1 ranking at stake in Cape Town series decider",
-    "url": "https://www.cricbuzz.com/cricket-news/140661/no-1-ranking-at-stake-in-cape-town-series-decider-cricbuzzcom",
-    "source": "Cricbuzz"
+    "title": "'It's a sign of times to come': South Africa skipper Temba Bavuma on Marco Jansen's IPL retirement",
+    "url": "https://sports.yahoo.com/general/articles/sign-times-come-south-africa-120800870.html",
+    "source": "Yahoo Sports"
    },
    {
-    "title": "South Africa select 'enforcer' Coetzee for Australia decider",
-    "url": "https://www.france24.com/en/live-news/20261026-south-africa-select-enforcer-coetzee-for-australia-decider",
-    "source": "France 24"
+    "title": "Double Blow For Marco Jansen As Punjab Kings Weigh Legal Action, CSA Reportedly Blocks PSL Move",
+    "url": "https://www.telecomasia.net/blog/double-blow-for-marco-jansen-as-punjab-kings-weigh-legal-action-csa-reportedly-blocks-psl-move/",
+    "source": "Telecom Asia Sport"
    }
   ],
   "first": "2026-10-27T10:15:15.802318+00:00",
-  "seen": "2026-10-27T10:15:15.802318+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "CA": "2026-10-27T10:15:15.802318+00:00"
+   "CA": "2026-10-27T10:15:15.802318+00:00",
+   "US": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "polar-vortex-forecast": {
@@ -216757,25 +216763,25 @@
   "traffic": "200+",
   "news": [
    {
-    "title": "Clima hoy en Santa Fe: el pronóstico del tiempo para este jueves 19 noviembre de 2026",
-    "url": "https://www.clarin.com/informacion-general/clima-hoy-santa-fe-pronostico-tiempo-jueves-19-noviembre-2026_0_69Vg4s7Nuw.html",
-    "source": "Clarin.com"
+    "title": "Clima hoy en Santa Fé: el pronóstico del tiempo para este 18 diciembre 2026",
+    "url": "https://www.infocampo.com.ar/clima-hoy-en-santa-fe-el-pronostico-del-tiempo-para-este-18-diciembre-2026/",
+    "source": "Infocampo"
    },
    {
-    "title": "Todo lo que tenés que saber antes de salir de casa este jueves 19 de noviembre",
-    "url": "https://www.ellitoral.com/area-metropolitana/santafe-serviciometeorologiconacional-puentecarretero-santotome-epe-aguassantafesinas-assa-rutaprovincial1_0_l0gsh2Ioii.html",
-    "source": "El Litoral"
+    "title": "El peor escenario para el Litoral: se prevé más lluvias intensas para la semana de la Navidad",
+    "url": "https://www.meteored.com.ar/noticias/prediccion/el-peor-escenario-para-el-litoral-se-preve-mas-lluvias-intensas-para-la-semana-de-la-navidad.html",
+    "source": "Meteored Argentina"
    },
    {
-    "title": "Clima en Santa Fe hoy jueves 19 de noviembre: cielo cubierto y temperatura cálida",
-    "url": "https://tn.com.ar/clima/alertas/2026/11/19/clima-en-santa-fe-hoy-jueves-19-de-noviembre-cielo-cubierto-y-temperatura-calida/",
-    "source": "TN"
+    "title": "¿Mesa adentro o al aire libre? El pronóstico para Nochebuena y Navidad en Santa Fe",
+    "url": "https://www.airedesantafe.com.ar/santa-fe/como-estara-el-tiempo-santa-fe-el-24-y-25-diciembre-el-pronostico-nochebuena-y-navidad-n680465",
+    "source": "Aire de Santa Fe"
    }
   ],
   "first": "2026-10-28T06:04:00.798939+00:00",
-  "seen": "2026-11-20T08:56:32.450477+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "AR": "2026-11-20T08:56:32.450477+00:00"
+   "AR": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "quien-se-fue-de-masterchef-hoy": {
@@ -226742,9 +226748,9 @@
   "traffic": "200+",
   "news": [
    {
-    "title": "Patrick Stewart’s last day on Avengers: Doomsday set revealed in Marvel’s tribute video to late actor",
-    "url": "https://ew.com/patrick-stewart-last-day-doomsday-set-revealed-marvel-tribute-video-12381751",
-    "source": "Entertainment Weekly"
+    "title": "Patrick Stewart’s Avengers: Doomsday Role Has Marvel Fans Asking Questions",
+    "url": "https://www.superherohype.com/movies/718179-patrick-stewart-professor-x-avengers-doomsday-role",
+    "source": "SuperHeroHype"
    },
    {
     "title": "Star Trek icon's final movie eyes billion-dollar mark over its opening weekend",
@@ -226752,13 +226758,13 @@
     "source": "Redshirts Always Die"
    },
    {
-    "title": "I Didn’t Think I’d Be In My Feels Over This Avengers Tribute To Patrick Stewart (But Wow)",
-    "url": "https://www.cinemablend.com/movies/marvel-avengers-tribute-patrick-stewart-emotional",
-    "source": "Cinemablend"
+    "title": "Talking ‘Dunesday’ and Patrick Stewart with ‘Doomsday’ stars | AP interview",
+    "url": "https://apnews.com/video/talking-dunesday-and-patrick-stewart-with-doomsday-stars-ap-interview-000001a27dbed05dadbffdbe2cfc0000",
+    "source": "AP News"
    }
   ],
   "first": "2026-10-29T21:37:22.556516+00:00",
-  "seen": "2026-12-17T08:45:05.038452+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "CO": "2026-11-29T06:14:07.328595+00:00",
    "UY": "2026-10-30T08:14:50.346511+00:00",
@@ -226767,7 +226773,7 @@
    "PY": "2026-10-29T21:37:22.556516+00:00",
    "CL": "2026-11-20T17:40:13.542459+00:00",
    "PE": "2026-11-20T17:40:13.542459+00:00",
-   "MX": "2026-12-17T08:45:05.038452+00:00"
+   "MX": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "hernan-barcos": {
@@ -261768,9 +261774,9 @@
    }
   ],
   "first": "2026-11-04T22:04:01.387175+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "EC": "2026-12-18T04:28:11.391299+00:00"
+   "EC": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "uepc": {
@@ -280367,28 +280373,28 @@
  },
  "pix": {
   "term": "pix",
-  "traffic": "2000+",
+  "traffic": "10000+",
   "news": [
    {
-    "title": "Bora ajudar a campanha Lula: doe R$ 13 até o dia 11! A sua ajuda faz diferença",
-    "url": "https://pt.org.br/bora-ajudar-a-campanha-lula-doe-r-13-ate-o-dia-11-a-sua-ajuda-faz-diferenca/",
-    "source": "Partido dos Trabalhadores"
+    "title": "Especialista esclarece que Pix não será taxado",
+    "url": "https://g1.globo.com/go/goias/videos-ja-1-edicao/video/especialista-esclarece-que-pix-nao-sera-taxado-15342770.ghtml",
+    "source": "G1"
    },
    {
-    "title": "PT abre 'vaquinha virtual' com meta de R$ 7 milhões em doações para quitar despesas de campanha de Lula",
-    "url": "https://oglobo.globo.com/politica/eleicoes-2026/noticia/2026/11/07/pt-abre-vaquinha-virtual-para-arrecadacao-de-r-7-milhoes-em-doacoes-para-quitar-despesas-de-campanha.ghtml",
-    "source": "O GLOBO"
+    "title": "Pix em 2027: o que muda com as novas regras do Banco Central",
+    "url": "https://tecnologia.ig.com.br/2026-12-15/pix-2027-o-que-muda-novas-regras-banco-central.html",
+    "source": "Portal iG"
    },
    {
-    "title": "PT pede Pix de R$ 13 para quitar custos de R$ 7 milhões da campanha de Lula",
-    "url": "https://www.metropoles.com/brasil/pt-pede-pix-de-r-13-para-quitar-custos-de-r-7-milhoes-da-campanha-de-lula",
-    "source": "Metrópoles"
+    "title": "Pix continua gratuito em 2027 e não pagará imposto; entenda",
+    "url": "https://www.agazeta.com.br/economia/fake-news-sobre-taxacao-do-pix-em-2027-volta-a-circular-entenda-1226",
+    "source": "A Gazeta"
    }
   ],
   "first": "2026-11-08T08:42:20.738297+00:00",
-  "seen": "2026-11-08T08:42:20.738297+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "BR": "2026-11-08T08:42:20.738297+00:00"
+   "BR": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "ciclone": {
@@ -292341,28 +292347,28 @@
  },
  "aire-de-santa-fe": {
   "term": "aire de santa fe",
-  "traffic": "500+",
+  "traffic": "100+",
   "news": [
    {
-    "title": "La crecida impacta en Arroyo Leyes: comenzaron a retirar a vecinos de las calles 8 y 12 por el avance del agua",
-    "url": "https://www.unosantafe.com.ar/santa-fe/la-crecida-impacta-arroyo-leyes-comenzaron-retirar-vecinos-las-calles-8-y-12-el-avance-del-agua-n10291310.html",
-    "source": "Diario Uno Santa Fe"
-   },
-   {
-    "title": "Arroyo Leyes: algunas familias ya debieron autoevacuarse",
-    "url": "https://www.lt10.com.ar/noticia/513466--arroyo-leyes-algunas-familias-ya-debieron-autoevacuarse",
-    "source": "LT10"
-   },
-   {
-    "title": "Arroyo Leyes monitorea la crecida del río: 16 familias se vieron afectadas y tres fueron evacuadas",
-    "url": "https://www.airedesantafe.com.ar/santa-fe/arroyo-leyes-monitorea-la-crecida-del-rio-16-familias-se-vieron-afectadas-y-tres-fueron-evacuadas-n676264",
+    "title": "Tormenta en Santa Fe: se registran fuertes lluvias en la ciudad y otras localidades de la región",
+    "url": "https://www.airedesantafe.com.ar/santa-fe/tormenta-santa-fe-se-registran-fuertes-lluvias-la-ciudad-y-otras-localidades-la-region-n680578",
     "source": "Aire de Santa Fe"
+   },
+   {
+    "title": "Poletti explicó por qué se anegó Santa Fe el fin de semana",
+    "url": "https://sinmordaza.com/noticia/528906-poletti-explico-por-que-se-anego-santa-fe-el-fin-de-semana.html",
+    "source": "Sin Mordaza"
+   },
+   {
+    "title": "Violeta Quiroz criticó al ejecutivo municipal tras los anegamientos en la ciudad: \"Falló la prevención\"",
+    "url": "https://www.ellitoral.com/area-metropolitana/violetaquiroz-ejecutivomunicipal-anegamientos-prevencionurbana-redespluviales-temporales-desagues-bocasdetormenta_0_Ri6Al42iR5.html",
+    "source": "El Litoral"
    }
   ],
   "first": "2026-11-10T21:23:22.756833+00:00",
-  "seen": "2026-11-10T21:23:22.756833+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "AR": "2026-11-10T21:23:22.756833+00:00"
+   "AR": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "jubilacion-anticipada": {
@@ -301382,28 +301388,28 @@
  },
  "pacto-historico": {
   "term": "pacto histórico",
-  "traffic": "2000+",
+  "traffic": "200+",
   "news": [
    {
-    "title": "El rastro de las falsedades de Luz Verónica Estrada, nuevo escándalo para el Pacto Histórico",
-    "url": "https://www.eltiempo.com/politica/congreso/el-rastro-de-las-falsedades-de-luz-veronica-estrada-nuevo-escandalo-para-el-pacto-historico-3603075",
-    "source": "El Tiempo"
+    "title": "Corcho, Harman y otros sectores del petrismo se alistan para disputarse el poder dentro del Pacto Histórico antes de las elecciones regionales | El Colombiano",
+    "url": "https://www.elcolombiano.com/colombia/politica/pacto-historico-convoca-congreso-nacional-disputas-rumbo-elecciones-regionales-2027-BO44978009",
+    "source": "El Colombiano"
    },
    {
-    "title": "Nuevo caso de título falso en el Pacto Histórico: Congresista Claudia Romero Nader habría mentido y exponen prueba",
-    "url": "https://www.semana.com/politica/articulo/nuevo-caso-de-titulo-falso-en-el-pacto-historico-congresista-claudia-romero-nader-habria-mentido-y-exponen-prueba/202641/",
-    "source": "Revista Semana"
+    "title": "Lista la resolución a Congreso del Pacto: será del 9 al 11 de abril de 2027",
+    "url": "https://www.lasillavacia.com/en-vivo/lista-la-resolucion-a-congreso-del-pacto-sera-del-9-al-11-de-abril-de-2027/",
+    "source": "La Silla Vacía"
    },
    {
-    "title": "“No es el único caso”: Felipe Pedraza, joven que descubrió los títulos falsos de Verónica Estrada",
-    "url": "https://caracol.com.co/2026/11/21/no-es-el-unico-caso-felipe-pedraza-joven-que-descubrio-los-titulos-falsos-de-veronica-estrada/",
-    "source": "Caracol Radio"
+    "title": "Pacto Histórico convoca a su primer congreso nacional para abril de 2027",
+    "url": "https://www.elespectador.com/politica/pacto-historico-convoca-a-su-primer-congreso-nacional-para-abril-de-2027/",
+    "source": "El Espectador"
    }
   ],
   "first": "2026-11-12T12:19:12.555185+00:00",
-  "seen": "2026-11-22T16:57:10.370220+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "CO": "2026-11-22T16:57:10.370220+00:00"
+   "CO": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "larry-vasquez": {
@@ -307515,28 +307521,28 @@
  },
  "clima-cordoba": {
   "term": "clima cordoba",
-  "traffic": "500+",
+  "traffic": "200+",
   "news": [
    {
-    "title": "Clima hoy en Córdoba: el pronóstico del tiempo para este viernes 27 noviembre de 2026",
-    "url": "https://www.clarin.com/informacion-general/clima-hoy-cordoba-pronostico-tiempo-viernes-27-noviembre-2026_0_jKDMfGwNiC.html",
-    "source": "Clarin.com"
-   },
-   {
-    "title": "Un cierre de semana bien caluroso y sin lluvia: el tiempo para este viernes en Córdoba",
-    "url": "https://eldoce.tv/videos/actualidad/2026/11/26/un-cierre-de-semana-bien-caluroso-y-sin-lluvia-el-tiempo-para-este-viernes-en-cordoba/",
+    "title": "Alerta naranja en Córdoba: cuándo llegará la tormenta a Capital tras dejar lluvias y granizo en el sur",
+    "url": "https://eldoce.tv/actualidad/2026/12/17/cordoba-bajo-alerta-naranja-en-vivo-advierten-por-fuertes-rafagas-y-chances-de-granizo/",
     "source": "eldoce"
    },
    {
-    "title": "Clima en Córdoba: cielo nublado y templado para este jueves 26 de noviembre",
-    "url": "https://tn.com.ar/clima/alertas/2026/11/26/clima-en-cordoba-hoy-jueves-26-de-noviembre-cielo-cubierto-y-templado/",
-    "source": "TN"
+    "title": "Tormentas en Córdoba: cayó granizo en el interior y rige alerta naranja en la capital",
+    "url": "https://www.cba24n.com.ar/cordoba/tormentas-en-cordoba--cayo-granizo-en-el-interior-y-rige-alerta-naranja-en-la-capital_a6b24535a37f96dc193b25c8b",
+    "source": "Cba24n"
+   },
+   {
+    "title": "Temporal: cayó granizo en Villa Ascasubi y Tancacha y hubo destrozos",
+    "url": "https://www.puntal.com.ar/temporal/temporal-cayo-granizo-villa-ascasubi-y-tancacha-y-hubo-destrozos-n270145",
+    "source": "puntal.com.ar"
    }
   ],
   "first": "2026-11-13T22:30:02.438906+00:00",
-  "seen": "2026-11-27T08:56:25.196665+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "AR": "2026-11-27T08:56:25.196665+00:00"
+   "AR": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "colo-colo-vs-racing": {
@@ -310920,29 +310926,30 @@
  },
  "dune-3": {
   "term": "dune 3",
-  "traffic": "10000+",
+  "traffic": "1000+",
   "news": [
    {
-    "title": "Think 'Barbenheimer' was big? 'Dunesday' may produce the biggest moviegoing weekend ever",
-    "url": "https://apnews.com/article/dunesday-doomsday-dune-box-office-5e3ebdd116ec2bdeeca98af529776035",
-    "source": "AP News"
-   },
-   {
-    "title": "'Doomsday' & 'Dune 3' $612M+ Global Presales Point To $1.1B Combined Opening Weekend: Box Office Preview",
-    "url": "https://deadline.com/2026/12/doomsday-dune-3-box-office-opening-projection-1237251166/",
+    "title": "‘Dune: Part Three’ Spicing Up $19M+ U.S. Previews — Box Office Update",
+    "url": "https://deadline.com/2026/12/box-office-dune-part-three-1237252966/",
     "source": "Deadline"
    },
    {
-    "title": "‘Avengers: Doomsday’ Could Shatter Box Office Record With $400 Million-Plus Debut, ‘Dune 3’ Eyes Huge $90 Million Launch",
-    "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-break-record-1236973802/",
-    "source": "Variety"
+    "title": "The Major Differences Between Dune: Part Three and Its Book, Dune Messiah",
+    "url": "https://www.vanityfair.com/story/dune-part-three-book-vs-movie",
+    "source": "Vanity Fair"
+   },
+   {
+    "title": "In Denis Villeneuve and Tanya Lapointe's vast 'Dune' universe is a story close to home in Quebec",
+    "url": "https://www.thestar.com/entertainment/movies/in-denis-villeneuve-and-tanya-lapointe-s-vast-dune-universe-is-a-story-close-to-home-in-quebec/article_db253ac3-0229-5a9c-a26e-bfb58446b817.html",
+    "source": "Toronto Star"
    }
   ],
   "first": "2026-11-14T09:54:28.262961+00:00",
-  "seen": "2026-12-16T02:00:07.228901+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "US": "2026-12-16T02:00:07.228901+00:00",
-   "PE": "2026-12-16T02:00:07.228901+00:00"
+   "PE": "2026-12-16T02:00:07.228901+00:00",
+   "CA": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "nyt-games": {
@@ -326037,25 +326044,25 @@
   "traffic": "100+",
   "news": [
    {
-    "title": "Governors Awards 2026: los mejores looks de la alfombra roja",
-    "url": "https://www.elespectador.com/moda-e-industria/governors-awards-2026-los-mejores-looks-de-la-alfombra-roja/",
+    "title": "El esclavo y el diván",
+    "url": "https://www.elespectador.com/opinion/columnistas/andres-cabal/el-esclavo-y-el-divan/",
     "source": "El Espectador"
    },
    {
-    "title": "De Gustavo Petro para Deicy Jiménez",
-    "url": "https://www.elespectador.com/opinion/caricaturistas/patan/de-gustavo-petro-para-deicy-jimenez/",
+    "title": "De muerte natural",
+    "url": "https://www.elespectador.com/judicial/de-muerte-natural/",
     "source": "El Espectador"
    },
    {
-    "title": "Un escándalo más a la lista de Gustavo Petro",
-    "url": "https://www.elespectador.com/opinion/caricaturistas/zuleta-zuleta/un-escandalo-mas-a-la-lista-de-gustavo-petro/",
-    "source": "El Espectador"
+    "title": "A 40 años del asesinato del periodista Guillermo Cano Isaza, la Fundación que lleva su nombre denuncia que los autores intelectuales siguen impunes",
+    "url": "https://www.eltiempo.com/justicia/delitos/a-40-anos-del-asesinato-del-periodista-guillermo-cano-isaza-la-fundacion-que-lleva-su-nombre-denuncia-que-los-autores-intelectuales-siguen-impunes-3609947",
+    "source": "El Tiempo"
    }
   ],
   "first": "2026-11-17T10:30:12.644719+00:00",
-  "seen": "2026-11-17T10:30:12.644719+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "CO": "2026-11-17T10:30:12.644719+00:00"
+   "CO": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "jose-felix-lafaurie": {
@@ -327581,28 +327588,29 @@
  },
  "icloud": {
   "term": "icloud",
-  "traffic": "200+",
+  "traffic": "100+",
   "news": [
    {
-    "title": "Is Apple down? Thousands report problems accessing services",
-    "url": "https://www.usatoday.com/story/tech/2026/11/17/apple-services-outage/92827849007/",
-    "source": "USA Today"
+    "title": "iCloud Private Relay is leaky again in iOS 27.3",
+    "url": "https://appleinsider.com/articles/26/12/15/icloud-private-relay-is-leaky-again-in-ios-273",
+    "source": "AppleInsider"
    },
    {
-    "title": "Apple confirms iCloud outage as users report issues with Apple Pay, App Store and other services",
-    "url": "https://tech.yahoo.com/general/breaking-news/article/apple-confirms-icloud-outage-as-users-report-issues-with-apple-pay-app-store-and-other-services-175614284.html",
-    "source": "Yahoo Tech"
+    "title": "iOS 27.3 Springs a Familiar Leak: iCloud Private Relay Not Private Again",
+    "url": "https://www.cnet.com/tech/mobile/ios-27-3-icloud-private-relay-leak/",
+    "source": "CNET"
    },
    {
-    "title": "Cyber outages live updates: Gmail, Apple Pay, iCloud the latest to go down",
-    "url": "https://nypost.com/2026/11/17/business/cyber-outages-live-updates-as-many-services-across-the-us-are-down/",
-    "source": "New York Post"
+    "title": "Paying for iCloud+ privacy? Your iPhone may be giving you away",
+    "url": "https://www.pcquest.com/security-products/paying-for-icloud-privacy-your-iphone-may-be-giving-you-away-12913713",
+    "source": "PCQuest"
    }
   ],
   "first": "2026-11-17T19:39:31.673553+00:00",
-  "seen": "2026-11-17T19:39:31.673553+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "EC": "2026-11-17T19:39:31.673553+00:00"
+   "EC": "2026-11-17T19:39:31.673553+00:00",
+   "CA": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "rusia-vs-venezuela": {
@@ -331214,20 +331222,20 @@
     "source": "Teleamazonas"
    },
    {
+    "title": "EEUU no quiere convertirse en Europa: está a punto de vetar los coches chinos todavía más",
+    "url": "https://www.hibridosyelectricos.com/coches/eeuu-no-quiere-convertirse-en-europa-esta-a-punto-de-vetar-los-coches-chinos-todavia-mas_91298_102.html",
+    "source": "Híbridos y Eléctricos"
+   },
+   {
     "title": "Bernie Moreno archivos",
     "url": "https://empresaexterior.com/tag/bernie-moreno/",
     "source": "Empresa Exterior"
-   },
-   {
-    "title": "China advierte a EE UU: la prohibición de coches chinos en Estados Unidos daña sus alianzas tecnológicas",
-    "url": "https://www.motor16.com/las-ultimas-noticias/prohibicion-coches-chinos-usa/",
-    "source": "Motor16"
    }
   ],
   "first": "2026-11-18T19:16:01.238361+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "EC": "2026-12-18T04:28:11.391299+00:00",
+   "EC": "2026-12-18T10:44:50.209390+00:00",
    "AR": "2026-12-11T21:15:09.764370+00:00"
   }
  },
@@ -342131,28 +342139,28 @@
  },
  "juego-de-magallanes-hoy": {
   "term": "juego de magallanes hoy",
-  "traffic": "2000+",
+  "traffic": "500+",
   "news": [
    {
-    "title": "Tigres dejan tendidos a Bravos para 8vo triunfo en fila en la LVBP",
-    "url": "https://www.mlb.com/es/news/tigres-dejan-tendidos-a-bravos-para-8vo-triunfo-en-fila-en-la-lvbp",
+    "title": "Águilas mantuvieron su gran paso y completan barrida sobre Tigres",
+    "url": "https://www.mlb.com/es/news/aguilas-mantuvieron-su-gran-paso-y-barren-a-tigres",
     "source": "MLB.com"
    },
    {
-    "title": "Gorkys Hernández llegó a 700 imparables en la Lvbp",
-    "url": "https://primicia.com.ve/deportes/gorkys-hernandez-llego-700-imparables-lvbp/",
-    "source": "Diario Primicia"
+    "title": "Águilas del Zulia viene en alza y se acerca a la clasificación",
+    "url": "https://www.beisbolplay.com/video/aguilas-del-zulia-viene-en-alza-y-se-acerca-a-la-clasificacion-136314",
+    "source": "BeisbolPlay"
    },
    {
-    "title": "Béisbol: Tigres de Aragua asume liderato en la LVBP",
-    "url": "https://mippci.gob.ve/beisbol-tigres-de-aragua-asume-liderato-en-la-lvbp/",
-    "source": "MIPPCI"
+    "title": "Águilas quiere volar directo hacia la postemporada (+resultados)",
+    "url": "https://unionradio.net/aguilas-quiere-volar-directo-hacia-la-postemporada-resultados/",
+    "source": "Unionradio.net"
    }
   ],
   "first": "2026-11-21T06:05:51.813607+00:00",
-  "seen": "2026-11-22T01:00:34.438162+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "VE": "2026-11-22T01:00:34.438162+00:00"
+   "VE": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "magallanes-vs-caribes": {
@@ -347987,16 +347995,16 @@
     "source": "Caras"
    },
    {
-    "title": "Los hijos de Cami Homs ya tienen diseñadores para sus looks para la boda de Tini y De Paul: quiénes",
-    "url": "https://elintransigente.com/2026/12/16/cami-homs-hijos-looks-boda-tini-de-paul/",
-    "source": "El Intransigente"
+    "title": "Se casan Tini Stoessel y Rodrigo De Paul: una historia de amor con escándalos, separación, reencuentro y planes de una familia",
+    "url": "https://www.clarin.com/fama/casan-tini-stoessel-rodrigo-paul-historia-amor-escandalos-separacion-reencuentro-planes-familia_0_6q1y3hko9n.html",
+    "source": "Clarin.com"
    }
   ],
   "first": "2026-11-22T16:57:10.370220+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "AR": "2026-11-22T16:57:10.370220+00:00",
-   "BO": "2026-12-18T04:28:11.391299+00:00"
+   "BO": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "nicolas-diez": {
@@ -369948,27 +369956,28 @@
   "traffic": "200+",
   "news": [
    {
-    "title": "Ines de Ramon Wears Plunging Metallic Dress for Parisian Date Night With Brad Pitt",
-    "url": "https://www.instyle.com/ines-de-ramon-plunging-metallic-dress-paris-date-night-brad-pitt-12338673",
-    "source": "InStyle"
+    "title": "Angelina Jolie and Brad Pitt’s daughter Shiloh Jolie requests privacy in rare public comment",
+    "url": "https://www.latimes.com/entertainment-arts/story/2026-12-17/angelina-jolie-brad-pitt-daughter-shiloh-requests-privacy",
+    "source": "Los Angeles Times"
    },
    {
-    "title": "Licensable picture: Photocall for the film \"The Further Mis-Adventures of Cliff Booth\", in Paris",
-    "url": "https://www.reutersconnect.com/item/photocall-for-the-film-the-further-mis-adventures-of-cliff-booth-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjYxUEFMQjJZVA",
-    "source": "Reuters Connect"
+    "title": "Brad Pitt and Angelina Jolie's Daughter Shiloh Makes First Public Statement",
+    "url": "https://variety.com/2026/film/news/brad-pitt-angelina-jolie-shiloh-public-statement-privacy-1236977149/",
+    "source": "Variety"
    },
    {
-    "title": "Paris The Further Mis-Adventures of Cliff Booth Screening",
-    "url": "https://www.wvnews.com/newsfeed/world/paris-the-further-mis-adventures-of-cliff-booth-screening/image_761d75ca-7dc2-5b85-b024-28fc189552c1.html",
-    "source": "WV News"
+    "title": "Brad Pitt and Angelina Jolie’s daughter Shiloh, 20, makes Instagram debut",
+    "url": "https://www.nydailynews.com/2026/12/16/brad-pitt-angelina-jolie-daughter-shiloh-instagram/",
+    "source": "New York Daily News"
    }
   ],
   "first": "2026-11-28T01:47:35.201462+00:00",
-  "seen": "2026-12-05T03:25:16.613106+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "CA": "2026-11-28T01:47:35.201462+00:00",
    "AR": "2026-11-28T23:36:48.965566+00:00",
-   "BR": "2026-12-05T03:25:16.613106+00:00"
+   "BR": "2026-12-05T03:25:16.613106+00:00",
+   "US": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "permis-de-conduire": {
@@ -378667,25 +378676,25 @@
   "traffic": "100+",
   "news": [
    {
-    "title": "TVN anuncia que redujo sus pérdidas en 557 millones en 2026 pese a compleja crisis financiera",
-    "url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/11/29/tvn-anuncia-que-redujo-su-perdidas-en-557-millones-en-2026-pese-compleja-crisis-financiera.shtml",
+    "title": "Kaiser arremete contra aporte de US$15 millones a TVN y lo califica de \"enfermo terminal\"",
+    "url": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/18/kaiser-arremete-contra-aporte-de-us15-millones-a-tvn-y-lo-califica-de-enfermo-terminal.shtml",
     "source": "BioBioChile"
    },
    {
-    "title": "TVN y su crisis financiera: patrimonio, deuda y pérdidas",
-    "url": "https://elfiltrador.com/tvn-deuda-2027-estados-financieros/",
-    "source": "El Filtrador"
+    "title": "Los US$15 millones a TVN en el proyecto de reajuste que desataron la furia de la derecha",
+    "url": "https://www.latercera.com/politica/noticia/los-us15-millones-de-dolares-a-tvn-en-el-proyecto-de-reajuste-que-desataron-la-furia-de-la-derecha/",
+    "source": "La Tercera"
    },
    {
-    "title": "Menos pérdidas, pero lejos de los números azules: TVN revela millonario déficit y ajustes para enfrentar la crisis",
-    "url": "https://www.adnradio.cl/2026/11/28/menos-perdidas-pero-lejos-de-los-numeros-azules-tvn-revela-millonario-deficit-y-ajustes-para-enfrentar-la-crisis/",
-    "source": "ADN Radio"
+    "title": "US$15 millones para asegurar el funcionamiento de 2027 y repactar deuda: el gobierno insiste en velar por la subsistencia de TVN",
+    "url": "https://www.theclinic.cl/2026/12/15/us3-millones-para-repactar-la-deuda-y-hasta-us15-millones-para-asegurar-el-funcionamiento-2027-el-gobierno-insiste-en-velar-por-la-subsistencia-de-tvn/",
+    "source": "The Clinic"
    }
   ],
   "first": "2026-11-30T03:59:38.202666+00:00",
-  "seen": "2026-11-30T03:59:38.202666+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "CL": "2026-11-30T03:59:38.202666+00:00"
+   "CL": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "hasta-cuando-dura-el-black-friday": {
@@ -382428,25 +382437,25 @@
   "traffic": "200+",
   "news": [
    {
-    "title": "Robert Downey Jr. deja su peculiar sello al estrenar su estrella en el Paseo de la Fama de Hollywood",
-    "url": "https://www.telemundo.com/noticias/noticias-telemundo/estados-unidos/video/robert-downey-jr-deja-su-peculiar-sello-al-estrenar-su-estrella-en-el-paseo-de-la-fama-de-hollywood-tmvo13255100",
-    "source": "Telemundo"
+    "title": "Chris Evans Picks Pedro Pascal as Ideal Babysitter for His Daughter During Interview",
+    "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/chris-evans-picks-pedro-pascal-212707584.html",
+    "source": "Yahoo"
    },
    {
-    "title": "Robert Downey Jr. recibió su estrella en Hollywood: una interrupción en su discurso lo hizo reaccionar como Tony Stark",
-    "url": "https://www.eluniversal.com.mx/espectaculos/robert-downey-jr-recibio-su-estrella-en-hollywood-una-interrupcion-en-su-discurso-lo-hizo-reaccionar-como-tony-stark/",
-    "source": "El Universal"
+    "title": "Pedro Pascal Puts His Own Spin on Babysitting Chris Evans’ Daughter",
+    "url": "https://www.realitytea.com/2026/12/17/pedro-pascal-babysit-chris-evans-daughter/",
+    "source": "Reality Tea"
    },
    {
-    "title": "Robert Downey Jr., villano de \"Avengers: Doomsday\", homenajeado en el Paseo de la Fama de Hollywood",
-    "url": "https://www.debate.com.mx/tendencias/robert-downey-jr.-villano-de-avengers-doomsday-homenajeado-en-el-paseo-de-la-fama-de-hollywood-20261216-0046.html",
-    "source": "Debate"
+    "title": "BEHEMOTH!: Erik Griffin On Pedro Pascal's Emotional Reaction",
+    "url": "https://mamasgeeky.com/2026/12/erik-griffin-behemoth-interview.html",
+    "source": "Mama's Geeky"
    }
   ],
   "first": "2026-12-01T05:59:33.177129+00:00",
-  "seen": "2026-12-17T08:45:05.038452+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "MX": "2026-12-17T08:45:05.038452+00:00",
+   "MX": "2026-12-18T10:44:50.209390+00:00",
    "CL": "2026-12-14T08:09:07.968797+00:00"
   }
  },
@@ -390234,12 +390243,13 @@
  },
  "eclipse-solar-anular": {
   "term": "eclipse solar anular",
-  "traffic": "500+",
+  "traffic": "100+",
   "news": [],
   "first": "2026-12-05T03:25:16.613106+00:00",
-  "seen": "2026-12-05T12:27:57.075597+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "UY": "2026-12-05T12:27:57.075597+00:00"
+   "UY": "2026-12-05T12:27:57.075597+00:00",
+   "VE": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "cumbia-club": {
@@ -391088,28 +391098,28 @@
  },
  "japao": {
   "term": "japão",
-  "traffic": "2000+",
+  "traffic": "200+",
   "news": [
    {
-    "title": "Japão 4 x 3 Brasil | Amistosos da Seleção Feminina: melhores momentos",
-    "url": "https://ge.globo.com/pi/futebol/futebol-feminino/jogo/05-12-2026/japao-brasil-amistoso.ghtml",
-    "source": "ge"
+    "title": "Núcleo da inflação ao consumidor do Japão dispara em novembro",
+    "url": "https://economia.uol.com.br/noticias/reuters/2026/12/18/nucleo-da-inflacao-ao-consumidor-do-japao-dispara-em-novembro.htm",
+    "source": "UOL Economia"
    },
    {
-    "title": "Futebol feminino: Brasil perde para Japão por 4 a 3 no último jogo de 2026",
-    "url": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-feminino-brasil-perde-para-japao-por-4-a-3-no-ultimo-jogo-de-2026/",
-    "source": "CNN Brasil"
+    "title": "Banco do Japão eleva juros a 1,5%, maior taxa em 31 anos",
+    "url": "https://www.poder360.com.br/poder-economia/banco-do-japao-eleva-juros-a-15-maior-taxa-em-31-anos/",
+    "source": "Poder360"
    },
    {
-    "title": "“Estamos prontos para fazer um jogo intenso e eficiente”, assegura Arthur Elias",
-    "url": "https://www.cbf.com.br/selecao-brasileira/noticias/noticias/selecao-feminina-principal/estamos-prontos-para-fazer-um-jogo-intenso-e-eficiente-assegura-arthur-elias-2",
-    "source": "CBF"
+    "title": "Iene se valoriza após alta do BOJ enquanto dólar recua de máxima em 21 meses",
+    "url": "https://br.investing.com/news/forex-news/iuane-se-mantem-firme-apos-alta-do-boj-enquanto-dolar-mira-oitava-semana-de-ganhos-2157221",
+    "source": "Investing.com Brasil - Finanças, Câmbio e Investimentos"
    }
   ],
   "first": "2026-12-05T12:27:57.075597+00:00",
-  "seen": "2026-12-05T12:27:57.075597+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "BR": "2026-12-05T12:27:57.075597+00:00"
+   "BR": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "walace": {
@@ -404879,7 +404889,7 @@
  },
  "casupa": {
   "term": "casupá",
-  "traffic": "200+",
+  "traffic": "500+",
   "news": [
    {
     "title": "El presidente de la Federación Rural advirtió que “el proyecto de la represa de Casupá no es la solución”",
@@ -404898,9 +404908,9 @@
    }
   ],
   "first": "2026-12-09T06:59:14.525466+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "UY": "2026-12-18T04:28:11.391299+00:00"
+   "UY": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "barcelona-vs-manchester-city": {
@@ -418629,8 +418639,8 @@
     "source": "Primicias"
    },
    {
-    "title": "Día 2 de la Novena de Aguinaldos 2026: guía de oraciones, consideración, gozos y villancicos para el 17 de diciembre",
-    "url": "https://www.eltiempo.com/vida/religion/dia-2-de-la-novena-de-aguinaldos-2026-guia-de-oraciones-consideracion-gozos-y-villancicos-para-el-17-de-diciembre-3609796",
+    "title": "Día 1 de la Novena de Aguinaldos 2026: guía de oraciones, consideración, gozos y villancicos para el 16 de diciembre",
+    "url": "https://www.eltiempo.com/vida/religion/dia-1-de-la-novena-de-aguinaldos-2026-guia-de-oraciones-consideracion-gozos-y-villancicos-para-el-16-de-diciembre-3609778",
     "source": "El Tiempo"
    },
    {
@@ -418640,9 +418650,9 @@
    }
   ],
   "first": "2026-12-16T02:00:07.228901+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "EC": "2026-12-18T04:28:11.391299+00:00"
+   "EC": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "mamelodi-sundowns-football-club": {
@@ -419863,17 +419873,17 @@
     "source": "Collider"
    },
    {
-    "title": "13 Avengers: Doomsday Spoilers For Those Who Don’t Want To See It",
-    "url": "https://kotaku.com/avengers-doomsday-spoilers-deaths-doctor-doom-tony-stark-iron-man-variant-2001010457",
-    "source": "Kotaku"
+    "title": "‘Avengers: Doomsday’ Cast: All the Deaths and Who Survives for ‘Secret Wars’",
+    "url": "https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/",
+    "source": "Variety"
    }
   ],
   "first": "2026-12-16T13:24:17.628225+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "PE": "2026-12-16T13:24:17.628225+00:00",
    "AR": "2026-12-18T04:28:11.391299+00:00",
-   "VE": "2026-12-17T08:45:05.038452+00:00"
+   "VE": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "concierto-maluma-entradas": {
@@ -422892,25 +422902,25 @@
   "traffic": "100+",
   "news": [
    {
-    "title": "Metropolitano: conoce las 6 estaciones donde puedes recargar tu tarjeta con Yape, Plin, Tunki y otras 12 billeteras digitales",
-    "url": "https://larepublica.pe/sociedad/2026/12/16/metropolitano-conoce-las-6-estaciones-donde-puedes-recargar-tu-tarjeta-con-yape-plin-tunki-y-otras-12-billeteras-digitales-1204256",
-    "source": "La República"
+    "title": "ATU advierte que concesionarios que no acepten reestructuración del contrato del Metropolitano podrían perder sus concesiones",
+    "url": "https://rpp.pe/lima/actualidad/atu-advierte-que-concesionarios-que-no-acepten-reestructuracion-del-contrato-del-metropolitano-podrian-perder-sus-concesiones-noticia-1723325",
+    "source": "RPP Noticias"
    },
    {
-    "title": "ATU: usuarios del Metropolitano ya pueden recargar sus tarjetas con billeteras digitales",
-    "url": "https://andina.pe/agencia/noticia-atu-usuarios-del-metropolitano-ya-pueden-recargar-sus-tarjetas-billeteras-digitales-1103996.aspx",
-    "source": "Agencia Andina"
+    "title": "Metropolitano: Primeros buses nuevos podrían circular durante el primer semestre del 2027",
+    "url": "https://canaln.pe/actualidad/metropolitano-primeros-buses-nuevos-podrian-circular-durante-primer-semestre-2027-n496896",
+    "source": "Canal N"
    },
    {
-    "title": "ATU: usuarios del Metropolitano ya pueden recargar sus tarjetas con billeteras digitales en seis estaciones [FOTOS]",
-    "url": "https://geniostv.pe/noticia/peru/atu-usuarios-del-metropolitano-ya-pueden-recargar-sus-tarjetas-con-billeteras-digitales-en-seis-estaciones-fotos",
-    "source": "https://geniostv.pe/"
+    "title": "Verano sin aire acondicionado en el Metropolitano: ATU aún no concreta la adenda para renovar los buses",
+    "url": "https://peru21.pe/lima/metropolitano-seguira-sin-aire-acondicionado-este-verano/",
+    "source": "Perú 21"
    }
   ],
   "first": "2026-12-17T02:05:54.860690+00:00",
-  "seen": "2026-12-17T02:05:54.860690+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "PE": "2026-12-17T02:05:54.860690+00:00"
+   "PE": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "maldonado": {
@@ -424051,26 +424061,26 @@
   "traffic": "200+",
   "news": [
    {
-    "title": "Avengers: Doomsday: explicación de la escena post-créditos de la película de Marvel",
-    "url": "https://elcomercio.pe/mag/fama/que-ver/avengers-doomsday-explicacion-de-la-escena-post-creditos-de-la-pelicula-de-marvel-mcu-vengadores-nnda-nnlt-noticia/",
+    "title": "'Dune: Parte Tres' no es el cierre que merecía la trilogía. Un espectáculo audiovisual arrollador que descarrila con su gestión del punto de vista",
+    "url": "https://www.espinof.com/criticas/dune-parte-tres-no-cierre-que-merecia-trilogia-espectaculo-audiovisual-arrollador-que-descarrila-su-gestion-punto-vista",
+    "source": "Espinof"
+   },
+   {
+    "title": "Timothée Chalamet, Jason Momoa y Anya Taylor-Joy hablan sobre las lecciones de “Dune”",
+    "url": "https://cnnespanol.cnn.com/2026/12/16/entretenimiento/video/dune-parte-3-chalamet-taylor-joy-momoa-trax",
+    "source": "CNN en Español"
+   },
+   {
+    "title": "Denis Villeneuve recuerda su experiencia como director de ‘Dune’: “Una de las más gratificantes”",
+    "url": "https://elcomercio.pe/luces/cine/denis-villeneuve-recuerda-su-experiencia-como-director-de-dune-una-de-las-mas-gratificantes-ultimas-noticia/",
     "source": "El Comercio Perú"
-   },
-   {
-    "title": "¿Tiene escenas postcréditos ‘Vengadores: Doomsday’? Cuántas hay, qué significan y quién es el misterioso perso",
-    "url": "https://as.com/meristation/cine/tiene-escenas-postcreditos-vengadores-doomsday-cuantas-hay-que-significan-y-quien-es-el-misterioso-personaje-que-aparece-f202612-n/",
-    "source": "Diario AS"
-   },
-   {
-    "title": "Mientras Cinépolis, Cinemex y Cinedot tienen Infinity Vision para ver al 100 películas como Avengers Doomsday, las cadenas Cineteca Nacional, Cine Tonalá, IFAL o Cinemagic se quedan atrás en esta tecnología",
-    "url": "https://www.informabtl.com/mientras-cinepolis-cinemex-y-cinedot-tienen-infinity-vision-para-ver-al-100-peliculas-como-avengers-doomsday-las-cadenas-cineteca-nacional-cine-tonala-ifal-o-cinemagic-se-quedan-atras-en-esta-tecn/",
-    "source": "InformaBTL"
    }
   ],
   "first": "2026-12-17T08:45:05.038452+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "EC": "2026-12-17T15:39:49.120694+00:00",
-   "PE": "2026-12-18T04:28:11.391299+00:00"
+   "PE": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "policia-municipal-de-chacao": {
@@ -424414,28 +424424,28 @@
  },
  "namor": {
   "term": "namor",
-  "traffic": "200+",
+  "traffic": "100+",
   "news": [
    {
-    "title": "¿Por qué quieren shippear a Sue Storm y Namor? La historia de Marvel en cómics",
-    "url": "https://www.excelsior.com.mx/espectaculos/que-paso-entre-namor-y-sue-storm",
-    "source": "Excélsior"
+    "title": "La crítica destroza el filme Avengers Doomsday; fans de la saga aplauden",
+    "url": "https://www.jornada.com.mx/2026/12/17/espectaculos/a07n1esp",
+    "source": "La Jornada"
    },
    {
-    "title": "Avengers: Doomsday consiguió algo que pocos esperaban: ser de las peores películas calificadas de Marvel en la historia",
-    "url": "https://www.xataka.com.mx/cine-y-tv/avengers-doomsday-consiguio-algo-que-pocos-esperaban-ser-peores-peliculas-calificadas-marvel-historia",
-    "source": "Xataka México"
+    "title": "Las 5 películas mejor calificadas de Marvel y las 5 peores (incluyendo Avengers: Doomsday)",
+    "url": "https://www.gq.com.mx/articulo/peliculas-de-marvel-mejor-y-peor-calificadas",
+    "source": "GQ México y Latinoamérica"
    },
    {
-    "title": "Final explicado de ‘Avengers: Doomsday’: qué significa para el futuro de Marvel y cómo conecta con ‘Avengers: Secret Wars’",
-    "url": "https://www.sensacine.com.mx/noticias/noticia-1000237631/",
-    "source": "SensaCine México"
+    "title": "\"Avengers: Doomsday\" reúne a más de 3 millones de espectadores en México durante su primer día en cartelera",
+    "url": "https://www.eluniversal.com.mx/espectaculos/avengers-doomsday-supera-los-3-millones-de-espectadores-en-mexico-dune-3-registra-apenas-190-mil/",
+    "source": "El Universal"
    }
   ],
   "first": "2026-12-17T08:45:05.038452+00:00",
-  "seen": "2026-12-17T08:45:05.038452+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "MX": "2026-12-17T08:45:05.038452+00:00"
+   "MX": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "sara-duterte-impeachment-update": {
@@ -426179,23 +426189,23 @@
   "traffic": "500+",
   "news": [
    {
-    "title": "Licensable picture: Milano,Italy Barbara Pedrotti ROAD SHOW DEL GIRO D'ITALIA presenta evento",
-    "url": "https://www.reutersconnect.com/item/milanoitaly-barbara-pedrotti-road-show-del-giro-ditalia-presenta-evento/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWUxYWUM",
+    "title": "Licensable picture: 119th Session Of The Bundestag",
+    "url": "https://www.reutersconnect.com/item/119th-session-of-the-bundestag/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBYUFo1Nks",
     "source": "Reuters Connect"
    },
    {
-    "title": "Licensable picture: NHL: Calgary Flames at Tampa Bay Lightning",
-    "url": "https://www.reutersconnect.com/item/nhl-calgary-flames-at-tampa-bay-lightning/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MTQ3Mjc",
+    "title": "Licensable picture: Panathinaikos v Brighton and Hove Albion UEFA Europa Conference League",
+    "url": "https://www.reutersconnect.com/item/panathinaikos-v-brighton-and-hove-albion-uefa-europa-conference-league/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWjFVS0s",
     "source": "Reuters Connect"
    },
    {
-    "title": "Licensable picture: House Speaker Pro Tem Rep. Blake Carpenter, R-Derby, speaks during a Legislative Coordinating Committee meeting inside the",
-    "url": "https://www.reutersconnect.com/item/house-speaker-pro-tem-rep-blake-carpenter-r-derby-speaks-during-a-legislative-coordinating-committee-meeting-inside-the/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MTM3MDI",
+    "title": "Licensable picture: Panathinaikos v Brighton and Hove Albion UEFA Europa Conference League",
+    "url": "https://www.reutersconnect.com/item/panathinaikos-v-brighton-and-hove-albion-uefa-europa-conference-league/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWjFVSlQ",
     "source": "Reuters Connect"
    }
   ],
   "first": "2026-12-17T20:22:56.130705+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "AR": "2026-12-17T20:22:56.130705+00:00",
    "CL": "2026-12-17T20:22:56.130705+00:00",
@@ -426203,7 +426213,7 @@
    "PE": "2026-12-17T20:22:56.130705+00:00",
    "EC": "2026-12-17T20:22:56.130705+00:00",
    "VE": "2026-12-17T20:22:56.130705+00:00",
-   "BO": "2026-12-18T04:28:11.391299+00:00",
+   "BO": "2026-12-18T10:44:50.209390+00:00",
    "UY": "2026-12-17T23:46:35.059088+00:00",
    "PY": "2026-12-18T04:28:11.391299+00:00"
   }
@@ -426495,19 +426505,19 @@
     "source": "TMZ"
    },
    {
-    "title": "Beverly Hills, 90210 Star Actor Has Tragically Died",
-    "url": "https://www.newsbreak.com/total-pro-sports-313944020/5077093080081-beverly-hills-90210-star-actor-has-tragically-died",
-    "source": "NewsBreak: Local News & Alerts"
+    "title": "‘Beverly Hills, 90210’ actor dies of pneumonia, reports say",
+    "url": "https://www.acadiananewsfirst.com/2026/12/17/beverly-hills-90210-actor-dies-pneumonia-reports-say/",
+    "source": "KATC"
    }
   ],
   "first": "2026-12-17T20:22:56.130705+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "CL": "2026-12-17T20:22:56.130705+00:00",
    "CA": "2026-12-17T20:22:56.130705+00:00",
    "CO": "2026-12-17T23:46:35.059088+00:00",
-   "PE": "2026-12-18T04:28:11.391299+00:00",
-   "VE": "2026-12-18T04:28:11.391299+00:00"
+   "PE": "2026-12-18T10:44:50.209390+00:00",
+   "VE": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "agustin-o-ryan-soler": {
@@ -426702,22 +426712,22 @@
     "source": "Sportsgambler"
    },
    {
+    "title": "Angry Ajax boss Míchel slams Tolu Arokodare: 'I never want to see that again'",
+    "url": "https://www.goal.com/en/news/angry-ajax-boss-michel-slams-tolu-arokodare-i-never-want-to-see-that-again/blt0ba350ca1a49e9cb",
+    "source": "Goal.com"
+   },
+   {
     "title": "Ter Stegen and Leonardo back in training ahead of Getafe clash",
     "url": "https://www.tufutbolero.com/en/news/ter-stegen-and-leonardo-back-in-training-ahead-of-getafe-3755cf",
     "source": "Tu Futbolero"
-   },
-   {
-    "title": "As many goals as red cards: Getafe's bizarre season ahead of Ajax clash",
-    "url": "https://www.goal.com/en/news/as-many-goals-as-red-cards-getafe-s-bizarre-season-ahead-of-ajax-clash/blt599eb04ec7db3536",
-    "source": "Goal.com"
    }
   ],
   "first": "2026-12-17T20:22:56.130705+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "PE": "2026-12-17T20:22:56.130705+00:00",
-   "BO": "2026-12-18T04:28:11.391299+00:00",
-   "PY": "2026-12-18T04:28:11.391299+00:00"
+   "BO": "2026-12-18T10:44:50.209390+00:00",
+   "PY": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "martin-vizcarra": {
@@ -428053,29 +428063,29 @@
  },
  "real-avila-contra-real-madrid": {
   "term": "real ávila contra real madrid",
-  "traffic": "5000+",
+  "traffic": "10000+",
   "news": [
    {
-    "title": "Real Ávila - Real Madrid: resumen, resultado y goles | Última hora de Copa del Rey en vivo hoy",
-    "url": "https://www.marca.com/futbol/copa-del-rey/real-avila-r-madrid/2026/12/17/01_0105_20261217_7101_186-directo.html",
+    "title": "Mourinho: \"El partido de Endrick es serio y de mucho trabajo, para mí tiene un significado importante\"",
+    "url": "https://www.marca.com/futbol/real-madrid/2026/12/17/mourinho-partido-endrick-serio-trabajo-mi-significado-importante.html",
     "source": "MARCA"
    },
    {
-    "title": "«Entiendo un poquito menos de motivación, pero los míos jugaron para ganar»",
-    "url": "https://fdpradio.com/entiendo-un-poquito-menos-de-motivacion-pero-los-mios-jugaron-para-ganar/",
-    "source": "FDP Radio"
+    "title": "Real Ávila-Real Madrid hoy, en directo: partido de la Copa del Rey, en vivo",
+    "url": "https://as.com/futbol/copa_del_rey/real-avila-real-madrid-copa-del-rey-hoy-en-vivo-f202612-d/",
+    "source": "Diario AS"
    },
    {
-    "title": "José Mourinho manda otro mensaje a Endrick y Vinícius",
-    "url": "https://www.fichajes.com/a3048552477877060511-jose-mourinho-manda-otro-mensaje-a-endrick",
-    "source": "Fichajes.com"
+    "title": "Real Madrid vence al Real Ávila y avanza a octavos de final de la Copa del Rey",
+    "url": "https://diez.bo/futbol/real-madrid-vence-al-real-avila-y-avanza-a-octavos-de-final-de-la-copa-del-rey_1797546080",
+    "source": "diez.bo"
    }
   ],
   "first": "2026-12-17T23:46:35.059088+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "UY": "2026-12-17T23:46:35.059088+00:00",
-   "BO": "2026-12-18T04:28:11.391299+00:00",
+   "BO": "2026-12-18T10:44:50.209390+00:00",
    "PY": "2026-12-18T04:28:11.391299+00:00"
   }
  },
@@ -428084,27 +428094,27 @@
   "traffic": "1000+",
   "news": [
    {
-    "title": "Muro verde e amarelo sem defesa para pesos pesados encarnados: as notas do Tondela",
-    "url": "https://sapo.pt/artigo/muro-verde-e-amarelo-sem-defesa-para-pesos-pesados-encarnados-as-notas-do-tondela-6b2471945c76fca25feba026",
+    "title": "Prestianni celebra reviravolta do Benfica",
+    "url": "https://www.rtp.pt/noticias/desporto/prestianni-celebra-reviravolta-do-benfica_v1786362",
+    "source": "RTP"
+   },
+   {
+    "title": "«Marco Silva parece não ter aprendido com o jogo do Viktoria Plzen»",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/marco-silva-parece-nao-ter-aprendido-com-o-jogo-do-viktoria-plzen?ref=Ultimas%20Noticias_BlocoUltimas",
+    "source": "Record"
+   },
+   {
+    "title": "Ricardo Costa: «Hoje viemos com aquela ilusão de fazer Taça...»",
+    "url": "https://sapo.pt/artigo/ricardo-costa-hoje-viemos-com-aquela-ilusao-de-fazer-taca-6b2470ab5c76fca25feb9be1",
     "source": "SAPO"
-   },
-   {
-    "title": "Bilhete para os 'quartos' da Taça: a vitória do FC Porto em Leiria em imagens",
-    "url": "https://www.abola.pt/galeria/bilhete-para-os-quartos-da-taca-a-vitoria-do-fc-porto-em-leiria-em-imagens-2026121718263759567",
-    "source": "A Bola"
-   },
-   {
-    "title": "Ricardo Costa: \"O Benfica meteu a carne toda no assador...\"",
-    "url": "https://maisfutebol.iol.pt/taca/taca-de-portugal/ricardo-costa-benfica-meteu-a-carne-toda-no-assador",
-    "source": "Maisfutebol"
    }
   ],
   "first": "2026-12-17T23:46:35.059088+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "EC": "2026-12-18T04:28:11.391299+00:00",
+   "EC": "2026-12-18T10:44:50.209390+00:00",
    "VE": "2026-12-17T23:46:35.059088+00:00",
-   "BO": "2026-12-18T04:28:11.391299+00:00"
+   "BO": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "alcalde-yahir-acuna": {
@@ -428164,25 +428174,25 @@
   "traffic": "100+",
   "news": [
    {
-    "title": "La inflación disparada arrastra a más del 50% de los españoles a celebrar la Navidad sin llegar a fin de me...",
-    "url": "https://okdiario.com/economia/cuentas-publicas/inflacion-disparada-arrastra-mas-del-50-espanoles-celebrar-navidad-sin-llegar-fin-mes-21416286",
-    "source": "OkDiario"
+    "title": "Navidad con menos regalos: Cómo hablar con los niños cuando el presupuesto familiar no alcanza",
+    "url": "https://www.elboyaldia.cl/noticia/sociedad/navidad-con-menos-regalos-como-hablar-con-los-ninos-cuando-el-presupuesto-familiar-",
+    "source": "El Boyaldía"
    },
    {
-    "title": "De los escaparates al sofá: así están cambiando las compras y los regalos de Navidad",
-    "url": "https://www.farodevigo.es/sociedad/2026/12/16/escaparates-sofa-cambiando-compras-regalos-137518337.html",
-    "source": "Faro de Vigo"
+    "title": "La advertencia de una experta en finanzas sobre el gasto en regalos para tus hijos en Navidad: \"Le estás haciendo algo positivo a ese niño cuando no le concedes todos sus deseos\"",
+    "url": "https://www.elperiodico.com/es/sociedad/20261218/gastos-regalos-hijos-navidad-elisabet-ruiz-experta-finanzas-137610616",
+    "source": "El Periódico"
    },
    {
-    "title": "El deporte gana peso en la cesta navideña: el 21% de los españoles comprará ropa deportiva",
-    "url": "https://www.2playbook.com/retail/deporte-gana-peso-en-cesta-navidena-21-espanoles-comprara-ropa-deportiva_24631_102.html",
-    "source": "2Playbook"
+    "title": "Navidad: ¿qué decirle a tu hijo si pide un regalo que no puedes pagar?",
+    "url": "https://diariocorreo.pe/miscelanea/navidad-que-decirle-a-tu-hijo-si-pide-un-regalo-que-no-puedes-pagar-noticia/",
+    "source": "Diario Correo"
    }
   ],
   "first": "2026-12-17T23:46:35.059088+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "PY": "2026-12-18T04:28:11.391299+00:00"
+   "PY": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "real-avila-x-real-madrid": {
@@ -428478,17 +428488,17 @@
  },
  "76ers-mavericks": {
   "term": "76ers - mavericks",
-  "traffic": "1000+",
+  "traffic": "200+",
   "news": [
    {
-    "title": "76ers snap losing streak, spoil Cooper Flagg's triple-double",
-    "url": "https://www.cbssports.com/nba/news/76ers-snap-losing-streak-spoil-cooper-flaggs-triple-double/",
-    "source": "CBS Sports"
+    "title": "LeBron James: “I’m not worried at all” about Tyrese Maxey",
+    "url": "https://www.talkbasket.net/234882-lebron-james-im-not-worried-at-all-about-tyrese-maxey",
+    "source": "TalkBasket.net"
    },
    {
-    "title": "Jaylen Brown returns in Sixers win as Joel Embiid, Tyrese Maxey break slumps",
-    "url": "https://www.phillyvoice.com/sixers-mavericks-76ers-news-analysis-jaylen-brown-lebron-james-joel-embiid-tyrese-maxey-vj-edgecombe/",
-    "source": "PhillyVoice"
+    "title": "Sixers throw down three ferocious dunks in the first quarter vs. Mavericks",
+    "url": "https://sports.yahoo.com/general/videos/sixers-throw-down-three-ferocious-054350204.html",
+    "source": "Yahoo Sports"
    },
    {
     "title": "Cooper Flagg follows Luka Doncic in major NBA historic feats after LeBron showdown",
@@ -428497,10 +428507,10 @@
    }
   ],
   "first": "2026-12-17T23:46:35.059088+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "MX": "2026-12-17T23:46:35.059088+00:00",
-   "EC": "2026-12-18T04:28:11.391299+00:00",
+   "EC": "2026-12-18T10:44:50.209390+00:00",
    "VE": "2026-12-18T04:28:11.391299+00:00"
   }
  },
@@ -428792,32 +428802,33 @@
  },
  "nuggets-hawks": {
   "term": "nuggets - hawks",
-  "traffic": "1000+",
+  "traffic": "500+",
   "news": [
    {
-    "title": "Nuggets seek third straight win as injured Hawks visit",
-    "url": "https://www.cbssports.com/nba/news/nuggets-seek-third-straight-win-as-injured-hawks-visit/",
-    "source": "CBS Sports"
+    "title": "Hawks vs Nuggets Prediction, Pick, NBA Odds for Thursday, December 17",
+    "url": "https://www.actionnetwork.com/nba/atlanta-hawks-vs-denver-nuggets-prediction-pick-nba-odds-for-thursday-december-17",
+    "source": "Action Network"
    },
    {
-    "title": "Three bold predictions for the Atlanta Hawks final game of their road trip vs the Nuggets",
-    "url": "https://www.si.com/nba/hawks/onsi/three-bold-predictions-for-the-atlanta-hawks-final-game-of-their-road-trip-vs-the-nuggets-01ma2hxv9xzv",
-    "source": "Sports Illustrated"
+    "title": "Highlights From Jamal Murray 33-Point Game",
+    "url": "https://www.nba.com/watch/video/highlights-from-jamal-murray-33-point-game-2",
+    "source": "NBA.com"
    },
    {
-    "title": "Hawks vs Nuggets LIVE, Score Updates, Stats and NBA Play-by-Play (120-112)",
-    "url": "https://www.vavel.com/en-us/nba/2026/12/17/1284194-hawks-vs-nuggets-live-score-updates-stats-and-nba-play-by-play.html",
-    "source": "VAVEL.com"
+    "title": "Nikola Jokic extends NBA record no player wants to hold",
+    "url": "https://basketnews.com/news-261499-nikola-jokic-extends-unwanted-nba-turnover-record-nuggets.html",
+    "source": "BasketNews.com"
    }
   ],
   "first": "2026-12-18T04:28:11.391299+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "AR": "2026-12-18T04:28:11.391299+00:00",
    "CL": "2026-12-18T04:28:11.391299+00:00",
    "CO": "2026-12-18T04:28:11.391299+00:00",
-   "PE": "2026-12-18T04:28:11.391299+00:00",
-   "VE": "2026-12-18T04:28:11.391299+00:00"
+   "PE": "2026-12-18T10:44:50.209390+00:00",
+   "VE": "2026-12-18T10:44:50.209390+00:00",
+   "EC": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "everton-cebolinha-santos": {
@@ -428874,7 +428885,7 @@
  },
  "beyonder": {
   "term": "beyonder",
-  "traffic": "100+",
+  "traffic": "200+",
   "news": [
    {
     "title": "The Beyonder Vs. The One-Above-All: Who Is Marvel's Supreme Being?",
@@ -428885,17 +428896,13 @@
     "title": "Avengers: Doomsday’s World Heart Is Based On Marvel’s Galactus Seed And The Beyonders",
     "url": "https://thedirect.com/article/avengers-doomsday-world-heart-marvel-galactus-seed-beyonders",
     "source": "The Direct"
-   },
-   {
-    "title": "I can't stop thinking about this stream Imfaooo it was so crazy#doomsday#kaicenat #marvel #mcu#avengers",
-    "url": "https://www.newsbreak.com/alexandria-363777649/5071693008423-i-can-t-stop-thinking-about-this-stream-imfaooo-it-was-so-crazy-doomsday-kaicenat-marvel-mcu-avengers",
-    "source": "NewsBreak: Local News & Alerts"
    }
   ],
   "first": "2026-12-18T04:28:11.391299+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "BR": "2026-12-18T04:28:11.391299+00:00"
+   "BR": "2026-12-18T04:28:11.391299+00:00",
+   "MX": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "nsa": {
@@ -428945,9 +428952,9 @@
    }
   ],
   "first": "2026-12-18T04:28:11.391299+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "CL": "2026-12-18T04:28:11.391299+00:00"
+   "CL": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "francisco-lopez": {
@@ -428955,25 +428962,25 @@
   "traffic": "200+",
   "news": [
    {
-    "title": "Actor Pancho López defiende a su hijo Frank Low de GH, por acusaciones de violencia de su expareja",
-    "url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/celebridades/2026/12/16/actor-pancho-lopez-defiende-a-su-hijo-frank-low-de-gh-por-acusaciones-de-violencia-de-su-expareja.shtml",
+    "title": "\"No podemos obviar este tema\": Panel de ’Gran Hermano’ ante denuncia contra Frank Low por violencia",
+    "url": "https://www.biobiochile.cl/noticias/espectaculos-y-tv/tv/2026/12/18/no-podemos-obviar-este-tema-panel-de-gran-hermano-ante-denuncia-contra-frank-low-por-violencia.shtml",
     "source": "BioBioChile"
-   },
-   {
-    "title": "Frank Low, el participante de \"Gran Hermano\" acusado de violencia por expareja",
-    "url": "https://www.cooperativa.cl/noticias/magazine/personajes/frank-low-el-participante-de-gran-hermano-acusado-de-violencia-por/2026-12-16/131644.html",
-    "source": "Cooperativa"
    },
    {
     "title": "La polémica del regreso de \"Gran Hermano\" a la pantalla de Chilevisión: acusan a participante de violencia",
     "url": "https://www.theclinic.cl/2026/12/16/la-polemica-del-regreso-de-gran-hermano-a-la-pantalla-de-chilevision-acusan-a-participante-de-violencia/",
     "source": "The Clinic"
+   },
+   {
+    "title": "Frank Low, el participante de \"Gran Hermano\" acusado de violencia por expareja",
+    "url": "https://www.cooperativa.cl/noticias/magazine/personajes/frank-low-el-participante-de-gran-hermano-acusado-de-violencia-por/2026-12-16/131644.html",
+    "source": "Cooperativa"
    }
   ],
   "first": "2026-12-18T04:28:11.391299+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "CL": "2026-12-18T04:28:11.391299+00:00"
+   "CL": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "ingrid-cruz": {
@@ -429059,27 +429066,27 @@
   "traffic": "500+",
   "news": [
    {
-    "title": "Trail Blazers snap 4-game skid with 108-100 win over Pacers",
-    "url": "https://www.cbssports.com/nba/news/trail-blazers-snap-4-game-skid-with-108-100-win-over-pacers/",
+    "title": "Portland Trail Blazers vs. Indiana Pacers Live Score and Stats - December 17, 2026 Gametracker",
+    "url": "https://www.cbssports.com/nba/gametracker/recap/NBA_20261217_POR@IND/",
     "source": "CBS Sports"
    },
    {
-    "title": "Donovan Clingan swats five shots vs. Indiana",
-    "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/donovan-clingan-swats-five-shots-vs-indiana",
-    "source": "NBC Sports"
+    "title": "Rick Carlisle, Pascal Siakam and Aaron Nesmith On Game Against the Trail Blazers | Media Availability",
+    "url": "https://www.nba.com/pacers/videos/rick-carlisle-pascal-siakam-and-aaron-nesmith-on-game-against-the-trail-blazers-media-availability",
+    "source": "NBA.com"
    },
    {
-    "title": "Game Recap: Trail Blazers 108, Pacers 100 (Dec.17)",
-    "url": "https://www.nba.com/watch/video/game-recap-trail-blazers-108-pacers-100-dec-17?plsrc=nba&collection=2026-27-game-recaps",
-    "source": "NBA.com"
+    "title": "Ivica Zubac double-double as Indiana lose to Portland",
+    "url": "https://karlobag.eu/en/sports/ivica-zubac-records-16-points-and-10-rebounds-as-indiana-pacers-fall-to-portland-ko8ut/",
+    "source": "KarloBag.eu"
    }
   ],
   "first": "2026-12-18T04:28:11.391299+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
    "CL": "2026-12-18T04:28:11.391299+00:00",
    "PE": "2026-12-18T04:28:11.391299+00:00",
-   "VE": "2026-12-18T04:28:11.391299+00:00"
+   "VE": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "festival-de-las-condes-2027-artistas": {
@@ -429217,25 +429224,25 @@
   "traffic": "1000+",
   "news": [
    {
-    "title": "Martha Moyano: el perfil de la nueva ministra de Desarrollo e Inclusión Social",
-    "url": "https://rpp.pe/politica/gobierno/martha-moyano-conoce-el-perfil-de-la-nueva-ministra-de-desarrollo-e-inclusion-social-noticia-1723313",
-    "source": "RPP Noticias"
-   },
-   {
     "title": "Maritza Canales renuncia al Ministerio de Desarrollo y se convierte en la segunda baja del gabinete de Keiko Fujimori",
     "url": "https://www.infobae.com/peru/2026/12/17/maritza-canales-renuncia-al-ministerio-de-desarrollo-y-se-convierte-en-la-segunda-baja-del-gabinete-de-keiko-fujimori/",
     "source": "Infobae"
    },
    {
-    "title": "Presidenta Fujimori agradece a Maritza Canales tras dejar el cargo por motivos de salud",
-    "url": "https://elperuano.pe/noticia/311340-presidenta-fujimori-agradece-a-maritza-canales-tras-dejar-el-cargo-por-motivos-de-salud",
+    "title": "Moyano asume el Midis",
+    "url": "https://elperuano.pe/noticia/311348-moyano-asume-el-midis",
     "source": "El Peruano"
+   },
+   {
+    "title": "Martha Moyano juró como nueva ministra de Desarrollo e Inclusión Social",
+    "url": "https://rpp.pe/politica/gobierno/martha-moyano-jura-como-ministra-de-desarrollo-e-inclusion-social-noticia-1723309",
+    "source": "RPP Noticias"
    }
   ],
   "first": "2026-12-18T04:28:11.391299+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "PE": "2026-12-18T04:28:11.391299+00:00"
+   "PE": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "martin-cauteruccio": {
@@ -429292,7 +429299,7 @@
  },
  "canal-4": {
   "term": "canal 4",
-  "traffic": "200+",
+  "traffic": "1000+",
   "news": [
    {
     "title": "Sorpresiva desvinculación en histórico ciclo de Canal 4: uno de sus integrantes se despidió al aire",
@@ -429311,9 +429318,9 @@
    }
   ],
   "first": "2026-12-18T04:28:11.391299+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "UY": "2026-12-18T04:28:11.391299+00:00"
+   "UY": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "accion": {
@@ -429321,25 +429328,25 @@
   "traffic": "500+",
   "news": [
    {
-    "title": "Las acciones de Reddit caen mientras el acuerdo con Google entra en su período final de 120 días",
-    "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-reddit-caen-mientras-el-acuerdo-con-google-entra-en-su-periodo-final-de-120-dias-3969594",
+    "title": "Flash de resultados (FDS) FactSet Research Systems Inc. registra unos ingresos de 643,8 millones USD en el primer trimestre, frente a los 643,5 millones previstos por FactSet",
+    "url": "https://es.marketscreener.com/noticias/flash-de-resultados-fds-factset-research-systems-inc-registra-unos-ingresos-de-643-8-millones-usd-ce7850ddd98cf221",
+    "source": "MarketScreener España"
+   },
+   {
+    "title": "¿Por qué sube hoy la acción de FactSet Research?",
+    "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-factset-research-93CH-3969845",
     "source": "Investing.com España"
    },
    {
-    "title": "¿Por qué cae la acción de Reddit en el mercado after-hours?",
-    "url": "https://mx.investing.com/news/stock-market-news/por-que-cae-la-accion-de-reddit-en-el-mercado-afterhours-93CH-3887196",
-    "source": "Investing.com México - Finanzas, Bolsa y Forex"
-   },
-   {
-    "title": "Acciones de Reddit caen al entrar acuerdo con Google en período final",
-    "url": "https://mx.investing.com/news/stock-market-news/acciones-de-reddit-caen-al-entrar-acuerdo-con-google-en-periodo-final-3887209",
-    "source": "Investing.com México - Finanzas, Bolsa y Forex"
+    "title": "FactSet Research supera por 0,24$ las previsiones de BPA en el primer trimestre del año",
+    "url": "https://es.investing.com/news/earnings/factset-research-supera-por-024-las-previsiones-de-bpa-en-el-primer-trimestre-del-ano-3968700",
+    "source": "Investing.com España"
    }
   ],
   "first": "2026-12-18T04:28:11.391299+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "UY": "2026-12-18T04:28:11.391299+00:00"
+   "UY": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "como-va-el-juego-de-magallanes-hoy": {
@@ -429352,20 +429359,20 @@
     "source": "Líder en deportes"
    },
    {
-    "title": "Tiburones de La Guaira dejó en blanco a Navegantes del Magallanes",
-    "url": "https://www.bancaynegocios.com/tiburones-de-la-guaira-dejo-en-blanco-a-navegantes-del-magallanes/",
-    "source": "Banca y Negocios"
+    "title": "Magallanes no pudo en el último choque ante Tiburones",
+    "url": "https://magallanesbbc.com.ve/noticias/magallanes-no-pudo-en-el-ultimo-choque-ante-tiburones",
+    "source": "Magallanes BBC"
    },
    {
-    "title": "LVBP: Dominio absoluto de Tiburones ante Magallanes y consistencia total de Leones en el cara a cara",
-    "url": "https://meridiano.net/beisbol/beisbol-venezolano/lvbp-dominio-absoluto-de-tiburones-ante-magallanes-y-consistencia-total-de-leones-en-el-cara-a-cara-20261217125300",
-    "source": "Meridiano.net"
+    "title": "Brayan Rocchio lidera la remontada de los Tiburones y logra 2 nuevos récords en su carrera en la LVBP",
+    "url": "https://elemergente.com/2026/12/brayan-rocchio-lidera-la-remontada-de-los-tiburones-y-logra-2-nuevos-records-en-su-carrera-en-la-lvbp.html",
+    "source": "El Emergente"
    }
   ],
   "first": "2026-12-18T04:28:11.391299+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "VE": "2026-12-18T04:28:11.391299+00:00"
+   "VE": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "juegos-de-hoy-lvbp": {
@@ -429373,25 +429380,25 @@
   "traffic": "200+",
   "news": [
    {
-    "title": "LVBP: Ildemaro Vargas quiere cumplir un gran sueño con Cardenales de Lara",
-    "url": "https://meridiano.net/beisbol/beisbol-venezolano/lvbp-ildemaro-vargas-quiere-cumplir-un-gran-sueno-con-cardenales-de-lara-20261217163600",
-    "source": "Meridiano.net"
+    "title": "Javier Sanoja, otro grandeliga que vino a ser la grúa de su equipo",
+    "url": "https://www.liderendeportes.com/baseball/lvbp/javier-sanoja-otro-grandeliga-que-vino-a-ser-la-grua-de-su-equipo/",
+    "source": "Líder en deportes"
    },
    {
-    "title": "Águilas del Zulia y Cardenales de Lara concretan barridas en la jornada de la LVBP",
-    "url": "https://www.eluniversal.com/deportes/247585/aguilas-del-zulia-y-cardenales-de-lara-concretan-barridas-en-la-jornada-de-la-lvbp",
-    "source": "EL UNIVERSAL"
+    "title": "LVBP: Javier Sanoja sigue encendido con el madero y deja otra espectacular actuación con Cardenales",
+    "url": "https://www.albat.com/mlb/lvbp-javier-sanoja-sigue-encendido-con-el-madero-y-deja-otra-espectacular-actuacion-con-cardenales-20261217-0047.html",
+    "source": "Al Bat"
    },
    {
-    "title": "#LVBP: Resultados de ayer y juegos para hoy",
-    "url": "https://televen.com/el-noticiero/lvbp/lvbp-resultados-de-ayer-y-juegos-para-hoy-10/",
-    "source": "televen.com"
+    "title": "Sanoja: La bujía de Cardenales",
+    "url": "https://elperiodiquito.com/deportes/132240/sanoja-la-bujia-de-cardenales/",
+    "source": "El Periodiquito"
    }
   ],
   "first": "2026-12-18T04:28:11.391299+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "VE": "2026-12-18T04:28:11.391299+00:00"
+   "VE": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "magallanes-vs-caracas": {
@@ -429430,25 +429437,25 @@
     "source": "Opinión Bolivia"
    },
    {
-    "title": "Imputan al exalcalde Iván Arias por el caso del puente Víctor Paz Estenssoro",
-    "url": "https://erbol.com.bo/seguridad/imputan-al-exalcalde-iv%C3%A1n-arias-por-el-caso-del-puente-v%C3%ADctor-paz-estenssoro",
-    "source": "Erbol |"
-   },
-   {
     "title": "Dura respuesta de Arias al alcalde Dockweiler: “No hay un puente a la nada... solo las mentes vacías tienen nada en la cabeza\"",
     "url": "https://www.vision360.bo/noticias/2026/12/16/82000-dura-respuesta-de-arias-al-alcalde-dockweiler-no-hay-un-puente-a-la-nada-solo-las-mentes-vacias-tienen-nada-en-la-cabeza",
     "source": "Visión 360"
+   },
+   {
+    "title": "La Paz: imputan al exalcalde Arias por dos delitos en caso de construcción de un puente",
+    "url": "https://eldeber.com.bo/pais/paz-imputan-exalcalde-arias-dos-delitos-caso-construccion-puente_1797288310",
+    "source": "El Deber"
    }
   ],
   "first": "2026-12-18T04:28:11.391299+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "BO": "2026-12-18T04:28:11.391299+00:00"
+   "BO": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "luis-amarilla": {
   "term": "luis amarilla",
-  "traffic": "200+",
+  "traffic": "500+",
   "news": [
    {
     "title": "Los que deben volver a Cerro Porteño para someterse al “colador”",
@@ -429467,9 +429474,9 @@
    }
   ],
   "first": "2026-12-18T04:28:11.391299+00:00",
-  "seen": "2026-12-18T04:28:11.391299+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
   "geos": {
-   "PY": "2026-12-18T04:28:11.391299+00:00"
+   "PY": "2026-12-18T10:44:50.209390+00:00"
   }
  },
  "mac-jones": {
@@ -429871,6 +429878,783 @@
   "seen": "2026-12-18T04:28:11.391299+00:00",
   "geos": {
    "CA": "2026-12-18T04:28:11.391299+00:00"
+  }
+ },
+ "sofia-bonelli": {
+  "term": "sofia bonelli",
+  "traffic": "100+",
+  "news": [
+   {
+    "title": "El importante logro académico que alcanzó Sofía Bonelli, la novia de Claudio Paul Caniggia",
+    "url": "https://www.ciudad.com.ar/espectaculos/2026/12/17/el-importante-logro-academico-que-alcanzo-sofia-bonelli-la-novia-de-claudio-paul-caniggia/",
+    "source": "Ciudad Magazine"
+   },
+   {
+    "title": "Sofía Bonelli, novia de Claudio Paul Caniggia, celebró un importante logro académico junto al exjugador",
+    "url": "https://www.lanacion.com.ar/espectaculos/sofia-bonelli-novia-de-claudio-paul-caniggia-se-recibio-en-un-programa-de-gestion-deportiva-y-lo-nid16122026/",
+    "source": "La Nación"
+   },
+   {
+    "title": "Sofía Bonelli sorprendió con una inesperada noticia y Claudio Paul Caniggia estuvo a su lado: qué se viene ahora",
+    "url": "https://www.a24.com/trends/sofia-bonelli-sorprendio-una-inesperada-noticia-y-claudio-paul-caniggia-estuvo-su-lado-que-se-viene-ahora-n1626476",
+    "source": "A24.com"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "AR": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "lata-terrabusi-115-anos": {
+  "term": "lata terrabusi 115 años",
+  "traffic": "100+",
+  "news": [
+   {
+    "title": "Terrabusi cumple 115 años y vuelve a apostar por la nostalgia: lanzó una lata coleccionable con 1 kilo de alfajores, galletitas y golosinas",
+    "url": "https://www.canal26.com/tendencias/2026/12/16/terrabusi-cumple-115-anos-y-vuelve-a-apostar-por-la-nostalgia-lanzo-una-lata-coleccionable-con-1-kilo-de-alfajores-galletitas-y-golosinas/",
+    "source": "Canal26"
+   },
+   {
+    "title": "Cuánto sale y dónde comprar la lata que lanzó Terrabusi por sus 115 años",
+    "url": "https://www.iprofesional.com/actualidad/472440-lata-terrabusi-edicion-especial-furor-coleccionistas",
+    "source": "iProfesional"
+   },
+   {
+    "title": "Terrabusi cumple 115 años y lo festeja con una lata de colección llena de clásicos",
+    "url": "https://infokioscos.com.ar/124532/lata-terrabusi-115-anos.html",
+    "source": "Infokioscos®"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "AR": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "hay-escena-post-credito-en-doomsday": {
+  "term": "hay escena post credito en doomsday",
+  "traffic": "100+",
+  "news": [
+   {
+    "title": "‘Vengadores: Doomsday’ llega a salas con Infinity Vision, una forma especial de ver el cine que tiene letra pequeña",
+    "url": "https://www.infobae.com/espana/cultura/2026/12/17/vengadores-doomsday-llega-a-los-cines-con-infinity-vision-una-forma-especial-de-ver-el-cine-que-tiene-letra-pequena/",
+    "source": "Infobae"
+   },
+   {
+    "title": "La escena post-credito de “Avengers: Doomsday” no se podrá ver en todos los cines argentinos",
+    "url": "https://www.ellitoral.com/show/avengersdoomsday-infinityvision-disney-argentina-hermanosrusso-patrickstewart-cines-marvel_0_pUMx2jH9U3.html",
+    "source": "El Litoral"
+   },
+   {
+    "title": "Avengers: Doomsday tiene una escena poscréditos que solo se puede ver en algunos cines",
+    "url": "https://indiehoy.com/cine/avengers-doomsday-tiene-una-escena-poscreditos-que-solo-se-puede-ver-en-algunos-cines/",
+    "source": "Indie Hoy"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "AR": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "sydney-fc": {
+  "term": "sydney fc",
+  "traffic": "200+",
+  "news": [
+   {
+    "title": "Prediction Sydney vs Perth Glory: analysis, odds and betting tips",
+    "url": "https://betmines.com/match-preview/sydney-vs-perth-glory-prediction-match-preview-and-analysis-a-league-men-18-12-2026",
+    "source": "BetMines"
+   },
+   {
+    "title": "ALW Match Preview: Fully focused Glory ready to shore up top spot by downing Wanderers",
+    "url": "https://perthglory.com.au/news/alw-match-preview-fully-focused-glory-ready-to-shore-up-top-spot-by-downing-wanderers/",
+    "source": "Perth Glory"
+   },
+   {
+    "title": "Kisnorbo: Competition driving Sky Blues forward ahead of Glory clash",
+    "url": "https://sydneyfc.com/news/kisnorbo-competition-driving-sky-blues-forward-ahead-of-glory-clash/",
+    "source": "Sydney FC"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "BR": "2026-12-18T10:44:50.209390+00:00",
+   "US": "2026-12-18T10:44:50.209390+00:00",
+   "MX": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "ipva-2027-sp": {
+  "term": "ipva 2027 sp",
+  "traffic": "10000+",
+  "news": [
+   {
+    "title": "IPVA 2027 SP tem valores venais divulgados; veja calendário e descontos",
+    "url": "https://www.uol.com.br/carros/noticias/redacao/2026/12/18/ipva-2027-sp-tem-calendario-divulgado-veja-datas-parcelamento-e-descontos.ghtm",
+    "source": "UOL"
+   },
+   {
+    "title": "IPVA 2027: quase 1 milhão de carros vão ganhar isenção automática; entenda",
+    "url": "https://www.metropoles.com/sao-paulo/ipva-2027-quase-1-milhao-de-carros-vao-ganhar-isencao-automatica-entenda",
+    "source": "Metrópoles"
+   },
+   {
+    "title": "Híbridos flex perdem isenção de IPVA em SP, e imposto vai quadruplicar até 2030",
+    "url": "https://www.estadao.com.br/jornal-do-carro/hibridos-flex-perdem-isencao-de-ipva-em-sp-e-imposto-vai-quadruplicar-ate-2030/",
+    "source": "Estadão"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "BR": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "aposentadoria-por-idade": {
+  "term": "aposentadoria por idade",
+  "traffic": "100+",
+  "news": [
+   {
+    "title": "Aposentadoria em 2027: Idade mínima progressiva chega ao teto para homens",
+    "url": "https://www.migalhas.com.br/depeso/469751/aposentadoria-2027-idade-minima-progressiva-chega-ao-teto-para-homens",
+    "source": "Migalhas"
+   },
+   {
+    "title": "Mudanças no INSS em 2027: o que muda para aposentados e segurados",
+    "url": "https://previdenciarista.com/blog/mudancas-no-inss-em-2027-o-que-muda-para-aposentados-e-segurados/",
+    "source": "Previdenciarista"
+   },
+   {
+    "title": "Quanto tempo falta para você se aposentar? Veja como fazer a simulação pelo Meu INSS",
+    "url": "https://veja.abril.com.br/brasil/quanto-tempo-falta-para-voce-se-aposentar-veja-como-fazer-a-simulacao-pelo-meu-inss/",
+    "source": "VEJA"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "BR": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "edital-receita-federal": {
+  "term": "edital receita federal",
+  "traffic": "2000+",
+  "news": [
+   {
+    "title": "Concurso Receita Federal: sai edital com 146 vagas e até R$24 mil",
+    "url": "https://folha.qconcursos.com/n/concurso-receita-federal-2026-edital",
+    "source": "Qconcursos Folha Dirigida"
+   },
+   {
+    "title": "Concurso Receita Federal: edital até a próxima semana!",
+    "url": "https://concursos.estrategia.com/portal/concurso-receita-federal-2026-edital-ate-proxima-semana/",
+    "source": "Estratégia Concursos"
+   },
+   {
+    "title": "Concurso Receita Federal: o que estudar para Analista-Tributário?",
+    "url": "https://magistrarcursos.com.br/blog/concurso-receita-federal-o-que-estudar-para-analista-tributario/",
+    "source": "Magistrar"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "BR": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "s27": {
+  "term": "s27",
+  "traffic": "1000+",
+  "news": [
+   {
+    "title": "Galaxy S27 Ultra vaza com módulo mais grosso que S26 Ultra, mas resolvendo velho incômodo",
+    "url": "https://www.tudocelular.com/mercado/noticias/n269784/galaxy-s27-ultra-espessura-camera-vazamento.html",
+    "source": "TudoCelular.com"
+   },
+   {
+    "title": "Galaxy S27 Pro pode ter tela igual à do Ultra e bordas mais finas",
+    "url": "https://canaltech.com.br/smartphone/galaxy-s27-pro-pode-ter-tela-igual-a-do-ultra-e-bordas-mais-finas/",
+    "source": "Canaltech"
+   },
+   {
+    "title": "O Samsung Galaxy S27 Ultra enfrenta três desafios notáveis.",
+    "url": "https://www.vietnam.vn/pt/samsung-galaxy-s27-ultra-doi-mat-voi-ba-thach-thuc-dang-chu-y",
+    "source": "Vietnam.vn"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "BR": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "ferias": {
+  "term": "ferias",
+  "traffic": "200+",
+  "news": [
+   {
+    "title": "Confira dicas de atividades com os filhos durante as férias",
+    "url": "https://g1.globo.com/to/tocantins/videos-bom-dia-tocantins/video/confira-dicas-de-atividades-com-os-filhos-durante-as-ferias-15342264.ghtml",
+    "source": "G1"
+   },
+   {
+    "title": "Férias escolas: saiba 5 dicas para estimular o desenvolvimento das crianças fora da sala de aula",
+    "url": "https://brasilescola.uol.com.br/noticias/ferias-escolas-dicas-estimular-desenvolvimento-criancas-fora-sala-aula/3133624.html",
+    "source": "Brasil Escola"
+   },
+   {
+    "title": "Psicólogo dá dicas aos pais para férias escolares longe das telas",
+    "url": "https://www.correiobraziliense.com.br/cidades-df/2026/12/7556281-psicologo-da-dicas-aos-pais-para-ferias-escolares-longe-das-telas.html",
+    "source": "Correio Braziliense"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "BR": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "seguridad-ciudadana": {
+  "term": "seguridad ciudadana",
+  "traffic": "100+",
+  "news": [
+   {
+    "title": "Concejal de Caldera cuestiona falta de personal en sede de Seguridad Ciudadana",
+    "url": "https://www.elzorronortino.cl/actualidad/concejal-de-caldera-cuestiona-falta-de-personal-en-sede-de-seguridad-ciudadana/",
+    "source": "Medio digital El Zorro Nortino"
+   },
+   {
+    "title": "Concejal de Caldera cuestiona falta de personal en sede de Seguridad Ciudadana a 446 días de su inauguración",
+    "url": "https://www.radioatacama.cl/regional/concejal-caldera-cuestiona-falta-personal-sede-seguridad-ciudadana-446-inauguracion",
+    "source": "Radio Atacama"
+   },
+   {
+    "title": "Huasco realizó sesión abierta del consejo comunal de seguridad pública",
+    "url": "https://www.elzorronortino.cl/espacio-ciudadano/huasco-realizo-sesion-abierta-del-consejo-comunal-de-seguridad-publica/",
+    "source": "Medio digital El Zorro Nortino"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "CL": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "fantasilandia": {
+  "term": "fantasilandia",
+  "traffic": "100+",
+  "news": [
+   {
+    "title": "Fantasilandia da un histórico salto tras 48 años: inauguran oficialmente su nuevo parque acuático en San Bernardo",
+    "url": "https://www.adnradio.cl/2026/12/17/fantasilandia-da-un-historico-salto-tras-48-anos-inauguran-oficialmente-su-nuevo-parque-acuatico-en-san-bernardo/",
+    "source": "ADN Radio"
+   },
+   {
+    "title": "Fantasilandia inaugura su parque acuático en San Bernardo: conoce sus atracciones y cómo llegar",
+    "url": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/fantasilandia-inaugura-su-parque-acuatico-en-san-bernardo-conoce-sus-atracciones-y-como-llegar_20261217/",
+    "source": "Radio Agricultura"
+   },
+   {
+    "title": "Fantasilandia inaugura su parque acuático 'Splash' en San Bernardo",
+    "url": "https://www.meganoticias.cl/nacional/538946-fantasilandia-inaugura-parque-acuatico-splash-san-bernardo-18-12-2026.html",
+    "source": "Meganoticias"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "CL": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "resultados-de-loterias": {
+  "term": "resultados de loterias",
+  "traffic": "1000+",
+  "news": [
+   {
+    "title": "Resultados de la Lotería de Manizales, miércoles 16 de diciembre de 2026",
+    "url": "https://centrodeinformacion.manizales.gov.co/resultados-de-la-loteria-de-manizales-miercoles-16-de-diciembre-de-2026/",
+    "source": "Centro de Información – Alcaldía de Manizales"
+   },
+   {
+    "title": "Lotería del Meta del miércoles 16 de diciembre de 2026: resultado, número ganador y premios del sorteo",
+    "url": "https://www.eltiempo.com/economia/finanzas-personales/loteria-del-meta-del-miercoles-16-de-diciembre-de-2026-resultado-numero-ganador-y-premios-del-sorteo-3609929",
+    "source": "El Tiempo"
+   },
+   {
+    "title": "Resultados de las loterías de Manizales, Meta, Valle y Baloto hoy, 16 de diciembre",
+    "url": "https://www.noticiascaracol.com/economia/resultados-de-las-loterias-de-manizales-meta-valle-y-baloto-hoy-16-de-diciembre-so35",
+    "source": "Noticias Caracol"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "CO": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "zona-cero": {
+  "term": "zona cero",
+  "traffic": "100+",
+  "news": [
+   {
+    "title": "¿Quién es el hombre víctima de atentado sicarial en Barranquilla que se moviliza en una camioneta de alta gama?",
+    "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/quien-es-el-hombre-victima-de-atentado-sicarial-en-barranquilla-que-se-moviliza-en-una-camioneta-de-alta-gama-3610263",
+    "source": "El Tiempo"
+   },
+   {
+    "title": "Hombre resulta gravemente herido en ataque a tiros en la calle 95 con carrera 46, norte de Barranquilla",
+    "url": "https://www.elheraldo.co/judicial/2026/12/18/hombre-resulta-gravemente-herido-en-ataque-a-tiros-en-la-calle-95-con-carrera-46-norte-de-barranquilla/",
+    "source": "ELHERALDO.CO"
+   },
+   {
+    "title": "Hombre herido en la 95 había sido capturado en 2021 como presunto zar del tráfico de armas",
+    "url": "https://zonacero.com/judiciales/hombre-herido-en-la-95-habia-sido-capturado-en-2021-como-presunto-zar-del-trafico-de",
+    "source": "Zona Cero"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "CO": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "resultado-de-loterias": {
+  "term": "resultado de loterias",
+  "traffic": "500+",
+  "news": [
+   {
+    "title": "Baloto y Baloto Revancha: conozca aquí los resultados del último sorteo del miércoles 16 de diciembre de 2026",
+    "url": "https://www.eltiempo.com/economia/finanzas-personales/baloto-y-baloto-revancha-conozca-aqui-los-resultados-del-ultimo-sorteo-del-miercoles-16-de-diciembre-de-3609939",
+    "source": "El Tiempo"
+   },
+   {
+    "title": "Números ganadores de Baloto y Revancha hoy, miércoles 16 de diciembre",
+    "url": "https://www.noticiascaracol.com/economia/numeros-ganadores-de-baloto-y-revancha-hoy-miercoles-16-de-diciembre-so35",
+    "source": "Noticias Caracol"
+   },
+   {
+    "title": "Lotería Baloto resultados hoy del sorteo",
+    "url": "https://www.semana.com/loterias/articulo/loteria-baloto-resultados-hoy-del-sorteo/202659/",
+    "source": "Revista Semana"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "CO": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "sentry": {
+  "term": "sentry",
+  "traffic": "100+",
+  "news": [
+   {
+    "title": "“Avengers: Doomsday” Is an Apocalyptic Slog",
+    "url": "https://www.newyorker.com/avengers-doomsday-is-an-apocalyptic-slog",
+    "source": "The New Yorker"
+   },
+   {
+    "title": "Cook review: ‘Avengers: Doomsday’ is an overstuffed disappointment",
+    "url": "https://www.ourquadcities.com/news/local-news/cook-review-avengers-doomsday-is-an-overstuffed-disappointment/",
+    "source": "OurQuadCities"
+   },
+   {
+    "title": "‘Avengers: Doomsday’ A “Misfire” That May “Further Diminish The Marvel Brand,” Wall Street Analyst Warns",
+    "url": "https://deadline.com/2026/12/avengers-doomsday-disney-marvel-critics-wall-street-1237252106/",
+    "source": "Deadline"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "CO": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "escena-post-creditos-doomsday": {
+  "term": "escena post creditos doomsday",
+  "traffic": "200+",
+  "news": [
+   {
+    "title": "Avengers: Doomsday: explicación de la escena post-créditos de la película de Marvel",
+    "url": "https://elcomercio.pe/mag/fama/que-ver/avengers-doomsday-explicacion-de-la-escena-post-creditos-de-la-pelicula-de-marvel-mcu-vengadores-nnda-nnlt-noticia/",
+    "source": "El Comercio Perú"
+   },
+   {
+    "title": "¿Tiene escenas postcréditos ‘Vengadores: Doomsday’? Cuántas hay, qué significan y quién es el misterioso perso",
+    "url": "https://as.com/meristation/cine/tiene-escenas-postcreditos-vengadores-doomsday-cuantas-hay-que-significan-y-quien-es-el-misterioso-personaje-que-aparece-f202612-n/",
+    "source": "Diario AS"
+   },
+   {
+    "title": "Mientras Cinépolis, Cinemex y Cinedot tienen Infinity Vision para ver al 100 películas como Avengers Doomsday, las cadenas Cineteca Nacional, Cine Tonalá, IFAL o Cinemagic se quedan atrás en esta tecnología",
+    "url": "https://www.informabtl.com/mientras-cinepolis-cinemex-y-cinedot-tienen-infinity-vision-para-ver-al-100-peliculas-como-avengers-doomsday-las-cadenas-cineteca-nacional-cine-tonala-ifal-o-cinemagic-se-quedan-atras-en-esta-tecn/",
+    "source": "InformaBTL"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "PE": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "florida-lottery": {
+  "term": "florida lottery",
+  "traffic": "200+",
+  "news": [
+   {
+    "title": "Florida Lottery Fantasy 5, Cash Pop results for Dec. 17, 2026",
+    "url": "https://www.floridatoday.com/story/news/local/2026/12/17/florida-lottery-results-thursday-december-17-2026/93290496007/",
+    "source": "Florida Today"
+   },
+   {
+    "title": "Wednesday lottery draw winners: $250,000, $100,000 and a Miami-Dade jackpot hit",
+    "url": "https://www.miamiherald.com/news/lottery/article318602725.html",
+    "source": "Miami Herald"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "US": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "desean-jackson": {
+  "term": "desean jackson",
+  "traffic": "100+",
+  "news": [
+   {
+    "title": "DeSean Jackson’s first schedule at new HBCU sets up Michael Vick rematch",
+    "url": "https://hbcugameday.com/2026/12/14/desean-jackson-michael-vick-hbcu-rematch-2027/",
+    "source": "HBCU Gameday"
+   },
+   {
+    "title": "Bethune-Cookman Football Announces 2027 Schedule",
+    "url": "https://bcuathletics.com/news/2026/12/12/bethune-cookman-football-announces-2027-schedule.aspx",
+    "source": "Bethune-Cookman University Athletics"
+   },
+   {
+    "title": "Michael Vick, DeSean Jackson set coaching clash for 2027",
+    "url": "https://sports.yahoo.com/college-football/articles/michael-vick-desean-jackson-set-214727882.html",
+    "source": "Yahoo Sports"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "US": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "chris-noth": {
+  "term": "chris noth",
+  "traffic": "100+",
+  "news": [
+   {
+    "title": "Exclusive | Chris Noth responds to 'deeply offensive' cheating allegations by former Harvard student",
+    "url": "https://pagesix.com/2026/12/16/celebrity-news/chris-noth-responds-to-deeply-offensive-cheating-allegations-by-former-harvard-student/",
+    "source": "Page Six"
+   },
+   {
+    "title": "Chris Noth Confirms He’s Unnamed Actor Accused of Cheating on His Wife in Essay",
+    "url": "https://people.com/chris-noth-denies-deeply-offensive-allegations-cheating-wife-substack-essay-12389484",
+    "source": "People.com"
+   },
+   {
+    "title": "Chris Noth responds to cheating allegations from former Harvard student who met him in NYC",
+    "url": "https://ew.com/chris-noth-responds-to-cheating-allegations-from-former-harvard-student-12386728",
+    "source": "Entertainment Weekly"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "US": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "eng-vs-sa": {
+  "term": "eng vs sa",
+  "traffic": "200+",
+  "news": [
+   {
+    "title": "South Africa vs England LIVE: First Test, day two, Johannesburg - cricket score & updates",
+    "url": "https://www.bbc.com/sport/cricket/live/cj9gd3wznvet",
+    "source": "BBC"
+   },
+   {
+    "title": "Snorting Nortje lets his 'snor' do the talking, as six-for singes England",
+    "url": "https://www.cricinfo.com/story/eng-vs-sa-tests-snorting-nortje-lets-his-snor-do-the-talking-as-six-for-singes-england-1567495",
+    "source": "Cricinfo"
+   },
+   {
+    "title": "Meet Anrich Nortje, the South African whose moustache is as scary as his 90mph bowling",
+    "url": "https://www.nytimes.com/athletic/7870374/2026/12/17/anrich-nortje-south-africa-england/",
+    "source": "The New York Times"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "US": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "333": {
+  "term": "333",
+  "traffic": "100+",
+  "news": [
+   {
+    "title": "Speaker Johnson strikes last-minute deal with Democrats on US spy powers — as conservatives revolt",
+    "url": "https://www.cnn.com/2026/12/16/politics/house-fisa-ndaa",
+    "source": "CNN"
+   },
+   {
+    "title": "House approves short-term extension of divisive national security surveillance measure",
+    "url": "https://apnews.com/article/congress-fisa-surveillance-70b1586899796140280ffae0a35e3f73",
+    "source": "AP News"
+   },
+   {
+    "title": "House leadership strikes bipartisan deal on FISA 702 spy powers",
+    "url": "https://thehill.com/homenews/house/6286619-democrats-secure-fisa-extension-deal/",
+    "source": "The Hill"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "US": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "dunkin-tote-bag": {
+  "term": "dunkin tote bag",
+  "traffic": "200+",
+  "news": [
+   {
+    "title": "Sweet Holiday Gift Ideas from Dunkin’®",
+    "url": "https://news.dunkindonuts.com/blog/sweet-holiday-gift-ideas-from-dunkin-2026",
+    "source": "Dunkin' Donuts"
+   },
+   {
+    "title": "Dunkin' is giving out free totes tomorrow, as long as you buy this",
+    "url": "https://www.usatoday.com/story/money/2026/12/17/free-dunkin-tote-friday-dec-18/93282656007/",
+    "source": "USA Today"
+   },
+   {
+    "title": "Dunkin’ is giving away free limited-edition tote bags on Dec. 18: How to claim",
+    "url": "https://mashable.com/life/dunkin-free-holiday-tote-bag-giveaway-how-to-claim",
+    "source": "Mashable"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "US": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "james-marsden": {
+  "term": "james marsden",
+  "traffic": "100+",
+  "news": [
+   {
+    "title": "Avengers: Doomsday - James Marsden, Rebecca Romijn and Kelsey Grammer Say Goodbye to X-Men",
+    "url": "https://www.denofgeek.com/movies/avengers-doomsday-james-marsden-rebecca-romijn-kelsey-grammer-goodybe-x-men/",
+    "source": "Den of Geek"
+   },
+   {
+    "title": "James Marsden Reacts To New Cyclops Casting For MCU’s X-Men Reboot",
+    "url": "https://www.imdb.com/news/ni66159075/?ref_=tt_nwr_1",
+    "source": "IMDb"
+   },
+   {
+    "title": "James Marsden’s Kids Make a Rare Red Carpet Appearance at Avengers: Doomsday Premiere in Los Angeles",
+    "url": "https://people.com/james-marsden-makes-rare-appearance-with-his-kids-at-avengers-doomsday-premiere-12382584",
+    "source": "People.com"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "MX": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "mercedes-formula-1": {
+  "term": "mercedes formula 1",
+  "traffic": "100+",
+  "news": [
+   {
+    "title": "Wolff confident Russell will rebound in 2027",
+    "url": "https://racer.com/2026/12/17/wolff-confident-russell-will-rebound-in-2027",
+    "source": "RACER - Racing News"
+   },
+   {
+    "title": "Toto Wolff first believed Kimi Antonelli would be an F1 world champion in 2018",
+    "url": "https://www.crash.net/f1/news/1112415/1/toto-wolff-first-believed-kimi-antonelli-would-be-f1-world-champion-2018",
+    "source": "Crash.net"
+   },
+   {
+    "title": "George Russell told to quit Mercedes as Ferrari announce bombshell resignation – RacingNews365 Review",
+    "url": "https://racingnews365.com/george-russell-told-to-quit-mercedes-as-ferrari-announce-bombshell-resignation-racingnews365-review",
+    "source": "RacingNews365"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "MX": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "canada-pension-plan": {
+  "term": "canada pension plan",
+  "traffic": "200+",
+  "news": [
+   {
+    "title": "Last Canada Pension Plan and OAS payments of 2026 are heading out soon",
+    "url": "https://globalnews.ca/news/12193064/cpp-oas-payments-december/",
+    "source": "Global News"
+   },
+   {
+    "title": "What to know about the last Canada Pension Plan payment of 2026",
+    "url": "https://www.ctvnews.ca/canada/article/what-to-know-about-the-last-canada-pension-plan-payment-of-2026/",
+    "source": "CTV News"
+   },
+   {
+    "title": "Canadians are receiving these government benefits early this month",
+    "url": "https://dailyhive.com/canada/benefits-cpp-oas-vpd-december-2026",
+    "source": "Daily Hive"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "CA": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "mark-carney-trade-deal": {
+  "term": "mark carney trade deal",
+  "traffic": "100+",
+  "news": [
+   {
+    "title": "Canada should take Trump's Jan. 1 tariff threat on autos 'very seriously': U.S. ambassador",
+    "url": "https://www.cbc.ca/news/politics/hoekstra-carney-trump-tariffs-january-threat-9.7465697",
+    "source": "CBC"
+   },
+   {
+    "title": "Here’s how Trump’s 50 per cent tariff threat will hit the Canadian auto industry",
+    "url": "https://nationalpost.com/news/heres-how-trumps-50-per-cent-tariff-threat-will-hit-the-canadian-auto-industry/",
+    "source": "National Post"
+   },
+   {
+    "title": "Trump’s ambassador for Canada issues warning about tariff threats",
+    "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/trump-could-put-off-threatened-jan-1-tariffs-if-trade-talks-see-progress-hoekstra/",
+    "source": "CTV News"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "CA": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "blood-test": {
+  "term": "blood test",
+  "traffic": "500+",
+  "news": [
+   {
+    "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+    "url": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html",
+    "source": "The New York Times"
+   },
+   {
+    "title": "FDA grants first approval to multicancer test for people 50 and older",
+    "url": "https://www.cnn.com/2026/12/15/health/fda-first-multicancer-detection-approval",
+    "source": "CNN"
+   },
+   {
+    "title": "FDA approves blood test that can look for cancer in healthy people. Here's what to know.",
+    "url": "https://www.cbsnews.com/news/fda-approves-grail-galleri-cancer-blood-test/",
+    "source": "CBS News"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "CA": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "caroline-elliott": {
+  "term": "caroline elliott",
+  "traffic": "200+",
+  "news": [
+   {
+    "title": "B.C. First Nations leaders call AG Elliott’s new litigation path ‘political theatre’",
+    "url": "https://www.biv.com/news/economy-law-politics/bc-first-nations-leaders-call-ag-elliotts-new-litigation-path-political-theatre-13145397",
+    "source": "Business in Vancouver"
+   },
+   {
+    "title": "Rescinding of Civil Litigation Directives is Political Theatre that Signals a Return to Adversarial Approaches",
+    "url": "https://www.newswire.ca/fr/news-releases/rescinding-of-civil-litigation-directives-is-political-theatre-that-signals-a-return-to-adversarial-approaches-895099567.html",
+    "source": "PR Newswire Canada"
+   },
+   {
+    "title": "B.C. Conservatives to let government lawyers argue Indigenous title is ‘extinguished’",
+    "url": "https://vancouversun.com/news/bc-conservatives-move-to-allow-government-lawyers-to-argue-extinguishment-of-indigenous-title/",
+    "source": "Vancouver Sun"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "CA": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "chargers-standings": {
+  "term": "chargers standings",
+  "traffic": "200+",
+  "news": [
+   {
+    "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+    "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
+    "source": "ESPN"
+   },
+   {
+    "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+    "source": "NBC Sports"
+   },
+   {
+    "title": "NFL Playoff Bracket Picture 2026-27, Standings, Scenarios After 49ers' Win vs. Chargers",
+    "url": "https://bleacherreport.com/articles/25546490-nfl-playoff-bracket-picture-2026-27-standings-scenarios-after-49ers-win-vs-chargers",
+    "source": "Bleacher Report"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "CA": "2026-12-18T10:44:50.209390+00:00"
+  }
+ },
+ "loki": {
+  "term": "loki",
+  "traffic": "200+",
+  "news": [
+   {
+    "title": "‘Avengers: Doomsday’ Just Made This MCU Time-Travel Sci-Fi Series Required Viewing",
+    "url": "https://collider.com/avengers-doomsday-loki-disney-plus-time-travel-sci-fi-required-viewing/",
+    "source": "Collider"
+   },
+   {
+    "title": "Everything From Loki You Need To Know To Understand Avengers: Doomsday (TVA, World Heart, & More)",
+    "url": "https://screenrant.com/loki-avengers-doomsday-need-to-know-world-heart-multiverse-tree/",
+    "source": "ScreenRant"
+   },
+   {
+    "title": "'Imagine if it was variant of loki': Did Doom Kill Loki to Create Battleworld for Secret Wars — or Was It Only a Variant?",
+    "url": "https://www.mcgoo.com.au/imagine-if-it-was-variant-of-loki-did-doom-kill-loki-to-create-battleworld-for-secret-wars-or-was-it-only-a-variant/",
+    "source": "www.mcgoo.com.au"
+   }
+  ],
+  "first": "2026-12-18T10:44:50.209390+00:00",
+  "seen": "2026-12-18T10:44:50.209390+00:00",
+  "geos": {
+   "CA": "2026-12-18T10:44:50.209390+00:00"
   }
  }
 }
